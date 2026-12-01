@@ -8,6 +8,7 @@ In the initial build phase specs carry a **Manual Verification Plan** instead of
 
 | Date | Type | File | Title | Roadmap | Owner | Status |
 |------|------|------|-------|---------|-------|--------|
+| 2026-12-01 | chore | [chore-l00c-neutral-vps-edge.md](chore-l00c-neutral-vps-edge.md) | Move the VPS edge out of the 43logistics project into a neutral /opt/edge | L-00c | both | in_implementation (app #119) |
 | 2026-11-21 | feature | [feature-ms04-posts-site-images-preview.md](feature-ms04-posts-site-images-preview.md) | Target posts per company, inline images and preview | MS-04 | both | in_implementation (app #107, GT #19) |
 | 2026-11-17 | feature | [feature-g07-sister-site-dedup.md](feature-g07-sister-site-dedup.md) | Stop AV and GT pages duplicating 43 in search | G-07 | both | in_implementation (app #105, GT #17) |
 | 2026-11-16 | feature | [feature-ms04-sales-site-scope.md](feature-ms04-sales-site-scope.md) | Limit sales staff to their assigned companies' leads | MS-04 | app | in_implementation (app #97) |

@@ -18,3 +18,6 @@ claude-analyze/43logistics-context-pack/
 
 # Accounting source files contain recipient phone numbers and addresses. Never commit.
 data_ketoan/*
+
+# Shared VPS edge bundle (ADR 0015): its own git repo, not part of this workspace's history.
+projects/vps-edge/
