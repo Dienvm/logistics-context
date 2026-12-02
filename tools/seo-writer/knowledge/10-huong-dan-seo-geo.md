@@ -72,7 +72,7 @@ Chủ doanh nghiệp quyết định (2026-11-23): **bài viết đại diện c
 
 ## 6. Hình ảnh
 
-Website chỉ dùng **ảnh thật** do công ty chụp hoặc sở hữu, tải lên kho media. Agent không tạo hay tìm ảnh trên mạng; agent đề xuất **vị trí và nội dung ảnh** để người viết chụp hoặc chọn.
+Ảnh có thể là ảnh công ty chụp hoặc ảnh tạo bằng ChatGPT (chủ doanh nghiệp, 2026-12-02). Agent không tìm ảnh trên mạng. Agent đề xuất **vị trí và nội dung** từng ảnh, kèm **prompt ChatGPT** để người viết tạo ảnh.
 
 - 3–5 ảnh mỗi bài: sau đoạn mở đầu hoặc trong mục đóng gói, mục quy trình, mục hàng hoá.
 - Tại đúng vị trí trong markdown, đặt một dòng riêng:
@@ -80,6 +80,20 @@ Website chỉ dùng **ảnh thật** do công ty chụp hoặc sở hữu, tải
   Người viết bôi đen cả dòng này, bấm **Chèn ảnh**, tải ảnh lên: dòng đánh dấu được thay bằng ảnh đúng chỗ. Tải nhiều ảnh một lần thì ảnh đầu thay dòng đang bôi đen, các ảnh còn lại nối xuống cuối bài.
 - Với mỗi ảnh, đưa ra: mô tả cần chụp; **alt tiếng Việt** và **alt tiếng Anh** (mô tả đúng nội dung ảnh, 8–15 chữ, có từ khoá khi tự nhiên, không bắt đầu bằng "ảnh"/"hình"); chú thích ngắn nếu cần.
 - Không có chữ trong ảnh (giá, tên nước, tiêu đề phải là chữ trên trang). Ảnh khách hàng chỉ dùng khi khách đồng ý và đã che thông tin cá nhân (tên, số điện thoại, địa chỉ trên nhãn).
+
+### Prompt ChatGPT để ảnh nét trên website
+
+Cột nội dung bài rộng khoảng 700 px; màn hình nét (2x) cần ảnh **rộng từ 1400 px**, nếu nhỏ hơn ảnh sẽ mờ (trang Media cảnh báo khi tải ảnh dưới 1400 px). ChatGPT không vẽ theo số pixel; nó chỉ có 3 khung: ngang 3:2 (1536 × 1024), vuông (1024 × 1024), dọc 2:3 (1024 × 1536). Vì vậy:
+
+- Luôn yêu cầu **khổ ngang tỉ lệ 3:2** (ra 1536 × 1024). Không dùng khổ vuông (1024 px, hơi thiếu) hay khổ dọc (bị cắt nhiều khi làm ảnh bìa). Ghi "2000 px" hay "4K" trong prompt không có tác dụng.
+- Ảnh bìa hiển thị khung 16:9, ảnh chia sẻ Facebook/Zalo là 1200 × 630, cả hai **cắt từ giữa ảnh**: đặt chủ thể chính ở giữa, chừa khoảng trống mép trên và dưới.
+- Mỗi `[ẢNH n]` kèm một prompt viết sẵn theo mẫu (tiếng Việt, một đoạn):
+
+  > Tạo ảnh chụp thực tế, khổ ngang tỉ lệ 3:2. <cảnh: ai, đang làm gì, với hàng gì, ở đâu>. Chủ thể chính đặt ở giữa khung hình, chừa khoảng trống ở mép trên và dưới. Ánh sáng tự nhiên, sắc nét, chi tiết rõ, màu tự nhiên. Không có chữ, số hay nhãn chữ trên ảnh.
+
+  Logo công ty ChatGPT hay vẽ sai và kèm chữ: nếu muốn có đồng phục công ty, chỉ tả màu áo (ví dụ "áo polo vàng"), không yêu cầu vẽ logo.
+- Cách lấy file: bấm **nút Download** trên ảnh trong ChatGPT, tải thẳng file đó (PNG) vào trang Media. Không copy ảnh, chụp màn hình hay gửi qua Zalo/Messenger rồi tải lại: các cách đó thu nhỏ ảnh (bài Đài Loan tháng 12/2026 bị mờ vì ảnh chỉ còn 760 px). Không cần nén trước, website tự nén.
+- Ảnh tự chụp: dùng file gốc từ điện thoại (ảnh iPhone HEIC xuất sang JPEG trước), không dùng ảnh đã gửi qua Zalo.
 
 ## 7. Bài cho "Cả 3 công ty" và bài riêng từng công ty
 

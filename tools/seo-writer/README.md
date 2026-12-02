@@ -39,7 +39,7 @@ Gõ yêu cầu như:
 Sau đó:
 
 1. Mở `/admin/posts/new/`, điền các ô theo Phần B của câu trả lời. Dán markdown vào ô Nội dung.
-2. Với mỗi dòng `[ẢNH n: …]`: bôi đen cả dòng → **Chèn ảnh** → tải ảnh thật lên (nhập alt VI và EN theo Phần C). Nếu tải nhiều ảnh trong một lần, ảnh đầu tiên thay dòng đang bôi đen, các ảnh còn lại được nối lần lượt xuống cuối bài: cắt từng dòng `![…](…)` đó dán vào đúng chỗ. Bấm **Xem trước** để kiểm tra.
+2. Với mỗi dòng `[ẢNH n: …]`: bôi đen cả dòng → **Chèn ảnh** → tải ảnh lên (nhập alt VI và EN theo Phần C). Ảnh ChatGPT: dùng prompt trong Phần C (khổ ngang 3:2), bấm nút **Download** trên ảnh và tải thẳng file đó lên; không copy hay chụp màn hình (ảnh bị thu nhỏ, hiển thị mờ). Nếu tải nhiều ảnh trong một lần, ảnh đầu tiên thay dòng đang bôi đen, các ảnh còn lại được nối lần lượt xuống cuối bài: cắt từng dòng `![…](…)` đó dán vào đúng chỗ. Bấm **Xem trước** để kiểm tra.
 3. Tạo bài nháp → trong trang sửa bài, bấm **Tạo bản nháp EN** → tab Tiếng Anh: dán bản EN (Phần D).
 4. Đọc lại các thông tin riêng của công ty, rồi xuất bản.
 
@@ -47,4 +47,4 @@ Sau đó:
 
 - **Bảng giá trong bài là bản sao có ngày** (chủ doanh nghiệp 2026-11-23, ngoại lệ với quy tắc 2): giá trong bài không tự đổi khi sửa bảng giá trong admin, nên phải sửa tay các bài sau mỗi lần đổi giá. Số ngày vận chuyển vẫn không ghi vào bài.
 - Bảng markdown chỉ hiển thị trong nội dung bài viết (từ bản sửa `fix/post-markdown-images-tables`), không hiển thị ở trang About hay chính sách.
-- Agent không tạo ảnh: chỉ đề xuất vị trí, nội dung và alt; ảnh phải là ảnh thật của công ty.
+- Agent không tạo ảnh: chỉ đề xuất vị trí, nội dung, alt và prompt ChatGPT (khổ ngang 3:2, 1536 × 1024). Ảnh dưới 1400 px chiều rộng sẽ mờ trên màn hình nét; trang Media cảnh báo khi tải ảnh như vậy lên.
