@@ -34,6 +34,8 @@
 - Văn phòng: 20 Tú Quỳ, Phường Hòa Khánh, TP Đà Nẵng.
 - Nhận hàng toàn quốc: khách ở tỉnh không có kho gửi chuyển phát trong nước tới kho gần nhất. Kho nhận hàng là sáu kho của hệ thống (Đà Nẵng, TP.HCM, Hà Nội, Huế, Quảng Bình, Quảng Trị); viết là "điểm nhận hàng của hệ thống", **không** viết là chi nhánh của GT.
 - Hàng đông lạnh: chỉ nhận ở những tuyến có quy định hàng hoá cho phép (xem `02-quy-dinh-hang-hoa.md`).
+- Dịch vụ **bao thuế** cho hàng đường biển đi Singapore và Malaysia (chủ doanh nghiệp xác nhận 2026-12-03). Phạm vi (loại hàng, giá trị lô) ghi trong báo giá từng lô; phụ thu theo mặt hàng vẫn có thể áp dụng. Viết đúng như vậy, không hứa thêm.
+- Bay nhanh đi Mỹ "khoảng 5–7 ngày bay", tính từ ngày hàng bay khỏi Việt Nam: chỉ được dùng trong bài GT về tuyến Mỹ, luôn ghi là thời gian dự kiến (ngoại lệ quy tắc 2, chủ doanh nghiệp 2026-12-03). Các tuyến khác vẫn không ghi số ngày.
 - **Chưa xác nhận, không được viết:** giờ làm việc, trang Facebook, số năm hoạt động, số khách.
 
 ## Không bao giờ viết (cho cả ba công ty)

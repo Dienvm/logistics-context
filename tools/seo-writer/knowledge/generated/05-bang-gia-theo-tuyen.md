@@ -1,6 +1,6 @@
 # Bảng giá theo tuyến (bản sao tham khảo để chép vào bài)
 
-> Xuất tự động từ database ngày 2026-11-23 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
+> Xuất tự động từ database ngày 2026-12-07 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
 > Ngoại lệ quy tắc 2 (chủ doanh nghiệp 2026-11-23): bài viết của một tuyến được chép bảng giá dưới đây, ghi "Giá tham khảo, cập nhật ngày …" theo ngày xuất ở dòng trên, và luôn kèm link tới bảng giá của trang tuyến. Chép nguyên văn ô giá, không tự tính, không làm tròn. Tuyến không có ở đây: không đưa giá vào bài.
 
 ## Singapore · `sg`

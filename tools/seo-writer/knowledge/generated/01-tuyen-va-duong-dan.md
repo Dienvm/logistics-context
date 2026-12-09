@@ -1,6 +1,6 @@
 # Tuyến vận chuyển và đường dẫn trang tuyến
 
-> Xuất tự động từ database ngày 2026-11-23 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
+> Xuất tự động từ database ngày 2026-12-07 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
 > Giá và thời gian vận chuyển KHÔNG có ở đây (quy tắc 2): trong bài, dẫn người đọc tới trang tuyến và trang Tính cước của đúng công ty.
 
 ## Trang dùng chung theo công ty

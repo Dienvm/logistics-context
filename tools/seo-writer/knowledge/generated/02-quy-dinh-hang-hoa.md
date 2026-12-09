@@ -1,6 +1,6 @@
 # Quy định hàng hoá đã được vận hành duyệt
 
-> Xuất tự động từ database ngày 2026-11-23 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
+> Xuất tự động từ database ngày 2026-12-07 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
 > Chỉ những quy định ở đây mới được viết là "nhận" hay "không nhận". Mặt hàng không có ở đây: viết "hãy hỏi trước qua Zalo", không khẳng định.
 
 ## Nhật Bản (`jp`)
