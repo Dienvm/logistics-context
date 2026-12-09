@@ -212,7 +212,7 @@ Check availability first with `command -v codex`; if it's missing, skip the step
 
 ### Git
 
-- App repo: branch from `main` (`feat/<roadmap-id>-<slug>`, `fix/<slug>`) and use Conventional Commits (`feat(route-page): …`). Open PRs with `gh`. Never push to `main` directly.
+- App repo: branch from `main` (`feat/<roadmap-id>-<slug>`, `fix/<slug>`) and use Conventional Commits (`feat(route-page): …`). Open PRs with `gh`. Never push to `main` directly. Merge your own PRs yourself once their checks pass, without waiting for an owner review (owner 2026-12-09; details in `.claude/rules/git-workflow.md`).
 - Stage explicit paths. Never `git add .` / `-A`, because they can pick up `.env*` and dumps.
 - Commit or push only when the user asks or a skill they invoked says to.
 
