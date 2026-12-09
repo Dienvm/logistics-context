@@ -11,11 +11,12 @@
 | Alternate name (schema) | "43Logistics.vn" | From Rank Math config |
 | Tagline (WP) | "Vận chuyển hàng Quốc Tế" | Confirmed |
 | Header tagline | "43 Logistics - Gửi hàng đi nước ngoài!" | Confirmed |
-| Legal company name | — | `NEEDS CONFIRMATION` |
-| Tax code (MST) / business licence | — | `NEEDS CONFIRMATION` |
-| Founded | — | `NEEDS CONFIRMATION` (site first published Oct 2023) |
+| Legal company name | International name (tax registry): "43 LOGISTICS IMPORT EXPORT TRADING SERVICES COMPANY LIMITED". Company type: Công ty TNHH (limited liability, non-state). Vietnamese legal name not supplied yet | International name **Confirmed** (owner, tax registry record, 2026-12-09); Vietnamese name `NEEDS CONFIRMATION` (Q-01) |
+| Tax code (MST) / business licence | MST **0402199000**, active; registered and tax address "24 Bình Hòa 6, Phường Cẩm Lệ, TP Đà Nẵng" (matches the head office); managed by Thuế cơ sở 4 TP Đà Nẵng; main activity "Hoạt động dịch vụ hỗ trợ khác liên quan đến vận tải". Legal representative on record: not published | **Confirmed** (owner, tax registry record, 2026-12-09) |
+| Founded | Active since **2023-07-05** (tax registry) | **Confirmed** (owner, 2026-12-09) |
 | Trust numbers (years, customers, shipments) | None on the old site. The only counters ("Outlet Office", "Happy Customer", "Local Courier") are theme demo widgets on the Lorem-ipsum About pages, so they are not facts | `NEEDS CONFIRMATION` (Q-23) |
 | Domain | `https://43logistics.vn` (https, non-www) | Confirmed |
+| Not affiliated | `43logistics.com` ("43 LOGISTICS … International Courier Services") is an unrelated foreign company; answer engines confused the two in the 2026-11 GEO panel. Never link to it; disambiguate with the tax code, founding year, Đà Nẵng address and the `.vn` domain | Confirmed (owner, 2026-12-09) |
 | Sister company | Quý Nam (`https://quynam.vn`), same HCMC address "34 Nguyễn Trọng Lội, P4, Tân Bình". **Reference for site structure only** (sitemap, page types, page count, layout, feature patterns). Its facts, prices, numbers, slogans, images and wording are **not** a source for 43logistics.vn; 43L publishes only its own facts | Confirmed by owner 2026-10-21 (Q-21, clarified the same day) |
 
 ## Locations
