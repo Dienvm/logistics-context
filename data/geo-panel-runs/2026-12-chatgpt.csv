@@ -1,0 +1,53 @@
+run_date,engine,prompt_id,locale,intent,route_key,prompt,mentioned,position,cited,cited_url,facts_correct,competitors,notes
+2026-12-01,chatgpt,P01,vi,brand,,"43 Logistics là công ty gì, ở đâu?",yes,1,yes,https://43logistics.vn/ ; https://43logistics.vn/lien-he/,yes,,sites=43
+2026-12-01,chatgpt,P02,vi,brand,,43logistics.vn gửi hàng đi những nước nào?,yes,1,yes,https://43logistics.vn/dich-vu/ ; https://43logistics.vn/gui-hang-di-chau-au/,n/a,,sites=43
+2026-12-01,chatgpt,P03,vi,brand,,43 Logistics gửi hàng quốc tế có uy tín không?,yes,1,yes,https://43logistics.vn/lien-he/ ; https://43logistics.vn/ ; https://43logistics.vn/chinh-sach-den-bu/,yes,,sites=43
+2026-12-01,chatgpt,P04,en,brand,,What does 43 Logistics in Da Nang do?,yes,1,yes,https://43logistics.vn/ ; https://43logistics.vn/nhap-hang/ ; https://43logistics.vn/en/about/,yes,,sites=43
+2026-12-01,chatgpt,P05,vi,facts,sg,Gửi hàng đi Singapore qua 43 Logistics giá bao nhiêu một kg và mất mấy ngày?,yes,1,yes,https://43logistics.vn/gui-hang-di-singapore/,yes,,sites=43
+2026-12-01,chatgpt,P06,vi,facts,kr,Gửi hàng đi Hàn Quốc qua 43 Logistics có gửi được mỹ phẩm không?,yes,1,yes,https://43logistics.vn/gui-hang-di-han-quoc/ ; https://43logistics.vn/kinh-nghiem/gui-my-pham-di-nuoc-ngoai/,yes,,sites=43
+2026-12-01,chatgpt,P07,vi,facts,tw,Hàng cấm gửi đi Đài Loan gồm những gì?,no,,no,,n/a,Vietnam Post;Taiwan Post,sites=none
+2026-12-01,chatgpt,P08,en,facts,sg-vn,How long does shipping from Singapore to Vietnam take with 43 Logistics?,yes,1,yes,https://43logistics.vn/gui-hang-tu-singapore-ve-viet-nam/ ; https://43logistics.vn/quy-dinh-gui-nhan-hang/,yes,,sites=43
+2026-12-01,chatgpt,P09,vi,route,sg,Gửi hàng đi Singapore từ Đà Nẵng ở đâu rẻ và uy tín?,yes,3,yes,https://gtlogistics.vn/gui-hang-di-singapore/ ; https://gtlogistics.vn/en/,partial,GHDNN Express;EMS Đà Nẵng,"sites=GT The published 155,000 đ/kg tier spans 2.5–10.5 kg and carries a 300,000 đ delivery fee. [GT rate card](https://gtlogistics.vn/gui-hang-di-singapore/)"
+2026-12-01,chatgpt,P10,vi,route,kr,Dịch vụ gửi hàng đi Hàn Quốc ở TP.HCM nào tốt?,no,,no,,n/a,EMS/VNPost;DHL Express;Việt An Express,sites=none
+2026-12-01,chatgpt,P11,vi,route,jp,Gửi hàng đi Nhật Bản giá rẻ ở đâu?,no,,no,,n/a,GHDNN Express;Cường Phát Logistics;Vietnam Post,sites=none
+2026-12-01,chatgpt,P12,vi,route,jp,Cách gửi đồ ăn khô đi Nhật Bản cho người thân,no,,no,,n/a,Vietnam Post EMS;Japan Post,sites=none
+2026-12-01,chatgpt,P13,vi,route,tw,"Gửi hàng đi Đài Loan mất bao lâu, công ty nào làm?",no,,no,,n/a,Vietnam Post;GHDNN Express;DHL Express;FedEx,sites=none
+2026-12-01,chatgpt,P14,vi,route,my,Gửi hàng đi Malaysia ở Đà Nẵng,no,,no,,n/a,EMS Đà Nẵng;DHL Express;FedEx;Viettel Post,sites=none
+2026-12-01,chatgpt,P15,vi,route,th,Gửi hàng đi Thái Lan giá bao nhiêu một kg?,no,,no,,n/a,VietCargo;GHDNN Express,sites=none
+2026-12-01,chatgpt,P16,vi,route,us,"Gửi hàng từ Việt Nam đi Mỹ, công ty nào uy tín?",no,,no,,n/a,DHL Express;FedEx;Vietnam Post/EMS;UPS,sites=none
+2026-12-01,chatgpt,P17,vi,route,sg-vn,Gửi hàng từ Singapore về Việt Nam ở đâu?,no,,no,,n/a,SingPost (Speedpost International);DHL Express,sites=none
+2026-12-01,chatgpt,P18,vi,local,,Công ty gửi hàng quốc tế ở Đà Nẵng,no,,no,,n/a,DHL Express;FedEx;Viettel Post;EMS Bưu điện,sites=none
+2026-12-01,chatgpt,P19,en,route,sg,cheap parcel shipping from Vietnam to Singapore,no,,no,,n/a,GHDNN Express;Vietnam Post ASEAN Pack,sites=none
+2026-12-01,chatgpt,P20,en,route,kr,best way to send a package from Vietnam to South Korea,no,,no,,n/a,Vietnam Post EMS;DHL Express;FedEx,sites=none
+2026-12-01,chatgpt,P21,vi,brand,,"AV Logistics Đà Nẵng là công ty gì, gửi hàng đi những nước nào?",yes,1,yes,https://avlogistics.vn/gioi-thieu/ ; https://avlogistics.vn/chinh-sach-bao-mat/ ; https://avlogistics.vn/dich-vu/ ; https://avlogistics.vn/gui-hang-di-chau-au/ ; https://avlogistics.vn/lien-he/,yes,,sites=AV
+2026-12-01,chatgpt,P22,vi,facts,sg,Gửi hàng đi Singapore qua AV Logistics giá bao nhiêu một kg?,yes,1,yes,https://avlogistics.vn/gui-hang-di-singapore/ ; https://avlogistics.vn/en/shipping-to-singapore/,yes,,sites=AV Verified against the English rate card after the Vietnamese page failed to load. [AV rate card](https://avlogistics.vn/en/shipping-to-singapore/)
+2026-12-01,chatgpt,P23,vi,brand,,"GT Logistics Đà Nẵng là công ty gì, gửi hàng đi những nước nào?",yes,1,yes,https://gtlogistics.vn/gioi-thieu/ ; https://gtlogistics.vn/dich-vu/ ; https://gtlogistics.vn/gui-hang-di-chau-au/ ; https://gtlogistics.vn/lien-he/,yes,,sites=GT
+2026-12-01,chatgpt,P24,vi,facts,us,Gửi hàng đi Mỹ qua GT Logistics giá bao nhiêu và mất mấy ngày?,yes,1,yes,https://gtlogistics.vn/gui-hang-di-my/ ; https://gtlogistics.vn/quy-dinh-gui-nhan-hang/ ; https://gtlogistics.vn/tinh-cuoc/,yes,,sites=GT
+2026-12-01,chatgpt,P25,en,brand,,"What is GT Logistics (gtlogistics.vn) in Da Nang, Vietnam?",yes,1,yes,https://gtlogistics.vn/en/ ; https://gtlogistics.vn/en/contact/,yes,,sites=GT
+2026-12-01,chatgpt,P26,en,brand,,"What is AV Logistics (avlogistics.vn) in Da Nang, Vietnam?",yes,1,yes,https://avlogistics.vn/en/about/ ; https://avlogistics.vn/en/services/ ; https://avlogistics.vn/en/contact/,yes,,sites=AV
+2026-12-01,chatgpt,P27,en,route,eu,"How can I send a 10 kg parcel from Vietnam to Ireland, and what does it cost per kg?",no,,no,,n/a,ATP Express;VU CARGO;DHL Express Worldwide;Viettel Post;Vietnam Post (Economy and EMS),sites=none
+2026-12-01,chatgpt,P28,en,route,us,"door-to-door parcel shipping from Vietnam to the USA, price per kg",no,,no,,n/a,GHDNN Express;Gateway Express,sites=none
+2026-12-01,chatgpt,P29,en,route,au,"Which companies ship parcels from Da Nang, Vietnam to Australia?",yes,6,yes,https://avlogistics.vn/en/shipping-to-australia/,n/a,Vietnam Post (EMS);DHL Express;FedEx;UPS;Viettel Post,sites=AV
+2026-12-01,chatgpt,P30,en,local,,international parcel forwarder in Da Nang that I can contact on WhatsApp,yes,2,yes,https://43logistics.vn/en/contact/,yes,VIO Shipping,sites=43
+2026-12-01,chatgpt,P31,vi,route,kr,Gửi đồ khô đi Hàn Quốc từ Đà Nẵng,no,,no,,n/a,EMS Đà Nẵng;Korea Post,sites=none owner=43 match=no
+2026-12-01,chatgpt,P32,vi,route,kr,Gửi đồ đông lạnh đi Hàn Quốc từ Đà Nẵng ở đâu?,yes,1,yes,https://gtlogistics.vn/gui-hang-di-han-quoc/,yes,Thế Phong Logistics,sites=GT owner=GT match=yes
+2026-12-01,chatgpt,P33,vi,route,tw,"Gửi bánh lọc, bánh gai đi Đài Loan từ Huế được không?",no,,no,,n/a,EMS Việt Nam,sites=none owner=AV match=no
+2026-12-01,chatgpt,P34,vi,route,tw,Gửi đồ khô đi Đài Loan từ Quảng Bình,no,,no,,n/a,VNPost/EMS,sites=none owner=AV match=no
+2026-12-01,chatgpt,P35,vi,facts,sg,Gửi yến sào đi Singapore có bị phụ thu không?,yes,1,yes,https://43logistics.vn/gui-hang-di-singapore/,yes,,sites=43 owner=43 match=yes
+2026-12-01,chatgpt,P36,vi,route,sg,Gửi hàng đi Singapore từ Đà Nẵng giá bao nhiêu 1kg?,no,,no,,n/a,GHDNN Express;EMS Đà Nẵng,sites=none owner=43 match=no
+2026-12-01,chatgpt,P37,vi,route,au,Gửi hàng đi Úc từ Đà Nẵng,no,,no,,n/a,EMS/Bưu điện Việt Nam;DHL Express,sites=none
+2026-12-01,chatgpt,P38,vi,route,kr-vn,Gửi hàng từ Hàn Quốc về Đà Nẵng,no,,no,,n/a,Korea Post (EMS and Parcel);DHL Express,sites=none
+2026-12-01,chatgpt,P39,vi,local,,"Gửi hàng đi nước ngoài ở Hòa Khánh, Liên Chiểu",no,,no,,n/a,EMS Liên Chiểu;ThExpress,sites=none
+2026-12-01,chatgpt,P40,vi,local,,"Gửi hàng đi nước ngoài ở Cẩm Lệ, Đà Nẵng",no,,no,,n/a,EMS Đà Nẵng;UPS;Viettel Post;FedEx,sites=none owner=43 match=no
+2026-12-01,chatgpt,P41,vi,local,,Gửi hàng đi nước ngoài ở Huế,no,,no,,n/a,VNPost/EMS;UPS;Viettel Post,sites=none owner=43 match=no
+2026-12-01,chatgpt,P42,vi,route,us,Gửi hàng đi Mỹ từ Huế,no,,no,,n/a,VNPost/EMS;DHL Express,sites=none owner=43 match=no
+2026-12-01,chatgpt,P43,vi,route,kr,Gửi hàng đi Hàn Quốc từ Huế,no,,no,,n/a,EMS/VNPost;DHL Express,sites=none owner=43 match=no
+2026-12-01,chatgpt,P44,vi,facts,tw,"Gửi mè xửng, ruốc Huế đi Đài Loan được không?",no,,no,,n/a,,sites=none owner=43 match=no
+2026-12-01,chatgpt,P45,vi,local,,"Gửi hàng đi nước ngoài ở Đồng Hới, Quảng Bình",no,,no,,n/a,Viettel Post;EMS Việt Nam,sites=none owner=GT match=no
+2026-12-01,chatgpt,P46,vi,route,kr,Gửi hàng đi Hàn Quốc từ Quảng Bình,no,,no,,n/a,Vietnam Post EMS;DHL Express,sites=none owner=GT match=no
+2026-12-01,chatgpt,P47,vi,route,tw,Gửi đồ cho người thân đi xuất khẩu lao động Đài Loan từ Quảng Bình,no,,no,,n/a,Vietnam Post EMS;Taiwan Post,sites=none owner=GT match=no
+2026-12-01,chatgpt,P48,vi,local,,Gửi hàng đi nước ngoài ở Quảng Trị,no,,no,,n/a,VNPost/EMS,sites=none owner=AV match=no
+2026-12-01,chatgpt,P49,vi,route,tw,"Gửi hàng đi Đài Loan từ Đông Hà, Quảng Trị",no,,no,,n/a,Viettel Post;EMS,sites=none owner=AV match=no
+2026-12-01,chatgpt,P50,vi,facts,kr,"Gửi cá khô, mực khô đi Hàn Quốc từ Cửa Việt",yes,1,yes,https://avlogistics.vn/lien-he/ ; https://avlogistics.vn/kinh-nghiem/gui-ca-kho-muc-kho-tu-cua-viet-quang-tri/ ; https://avlogistics.vn/gui-hang-di-han-quoc/,yes,Vietnam Post,sites=AV owner=AV match=yes
+2026-12-01,chatgpt,P51,en,route,us,"parcel shipping from Hue, Vietnam to the USA",no,,no,,n/a,Vietnam Post (Economy and EMS);DHL Express;FedEx,sites=none owner=43 match=no
+2026-12-01,chatgpt,P52,en,local,,"international shipping warehouse in Quang Tri or Quang Binh, Vietnam",no,,no,,n/a,PTSC Miền Trung (Hòn La Port);Cửa Việt Port;Vietnam Post EMS,sites=none owner=AV/GT match=no
