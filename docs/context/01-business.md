@@ -11,7 +11,7 @@
 | Alternate name (schema) | "43Logistics.vn" | From Rank Math config |
 | Tagline (WP) | "Vận chuyển hàng Quốc Tế" | Confirmed |
 | Header tagline | "43 Logistics - Gửi hàng đi nước ngoài!" | Confirmed |
-| Legal company name | International name (tax registry): "43 LOGISTICS IMPORT EXPORT TRADING SERVICES COMPANY LIMITED". Company type: Công ty TNHH (limited liability, non-state). Vietnamese legal name not supplied yet | International name **Confirmed** (owner, tax registry record, 2026-12-09); Vietnamese name `NEEDS CONFIRMATION` (Q-01) |
+| Legal company name | "Công ty TNHH Dịch vụ Thương mại Xuất nhập khẩu 43 Logistics" (cased like AV and GT; Google Maps shows it title-cased). International name (tax registry): "43 LOGISTICS IMPORT EXPORT TRADING SERVICES COMPANY LIMITED" | **Confirmed** (owner, 2026-12-09: tax registry record and Google Maps listing) |
 | Tax code (MST) / business licence | MST **0402199000**, active; registered and tax address "24 Bình Hòa 6, Phường Cẩm Lệ, TP Đà Nẵng" (matches the head office); managed by Thuế cơ sở 4 TP Đà Nẵng; main activity "Hoạt động dịch vụ hỗ trợ khác liên quan đến vận tải". Legal representative on record: not published | **Confirmed** (owner, tax registry record, 2026-12-09) |
 | Founded | Active since **2023-07-05** (tax registry) | **Confirmed** (owner, 2026-12-09) |
 | Trust numbers (years, customers, shipments) | None on the old site. The only counters ("Outlet Office", "Happy Customer", "Local Courier") are theme demo widgets on the Lorem-ipsum About pages, so they are not facts | `NEEDS CONFIRMATION` (Q-23) |
