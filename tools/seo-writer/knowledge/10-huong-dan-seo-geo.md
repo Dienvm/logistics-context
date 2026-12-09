@@ -48,7 +48,7 @@ Chủ doanh nghiệp quyết định (2026-11-23): **bài viết đại diện c
    - có 1–3 H3 khi cần chia nhỏ (cũng dạng câu hỏi hoặc cụm danh từ rõ nghĩa);
    - đoạn văn ngắn (2–4 câu), dùng danh sách khi liệt kê.
 4. **`## Quy trình gửi hàng`** (khi phù hợp): danh sách đánh số từng bước.
-5. **`## Câu hỏi thường gặp`**: 5–8 câu, mỗi câu là một `###` dạng câu hỏi, trả lời 2–4 câu, tự đứng được (không viết "như trên").
+5. **`## Câu hỏi thường gặp`** (bản tiếng Anh: `## Frequently asked questions`): 5–8 câu, mỗi câu là một `###` dạng câu hỏi, trả lời 2–4 câu, tự đứng được (không viết "như trên"). Giữ đúng tên mục và cấp tiêu đề: website tự đọc mục này thành dữ liệu FAQ cho Google và trợ lý AI (G-08). Mỗi câu trả lời nên gói trong một đoạn văn: với câu hỏi cuối, chỉ đoạn đầu tiên được lấy vào dữ liệu.
 6. **Đoạn kết 1–2 câu**, dẫn tới trang tuyến hoặc trang Tính cước. Không nhắc lại toàn bộ bài.
 
 Độ dài: **1.500–2.500 chữ** cho bài tiếng Việt (bài tổng hợp nhiều tuyến có thể tới 3.000). Không độn chữ: mỗi đoạn phải trả lời một câu hỏi.
