@@ -29,6 +29,7 @@ Start every new branch from a freshly fetched `origin/main`, not from another fe
 ## Pull requests
 
 - Open with `gh pr create -R Dienvm/<repo> --base main`. Title = Conventional Commit; body in English, with the spec path, AC checklist, verification evidence, "Outstanding owner questions" and conformance notes (`/implement` Step 7).
+- **Self-merge (owner 2026-12-09):** once a task the owner asked for is done, merge your own PRs with `gh pr merge <n> -R Dienvm/<repo> --merge`. Don't wait for an owner review. Before merging, every check that applies to the change must have passed locally: `lint`, `typecheck`, `check:boundaries`, `i18n:check` and `build` for app code, and none of them may be skipped silently. A failing check, an unresolved conflict or a red CI run blocks the merge; fix the cause first, or report it and leave the PR open. Never merge a PR someone else opened unless the owner asks, never use `--admin`, and never force-push.
 - Merge order across repos: app PR → context spec PR → context impl PR.
 - Submodule pointer bumps go in their own commit in the context repo, pointing at a commit that exists on the app's `main`.
 

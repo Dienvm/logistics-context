@@ -28,7 +28,10 @@ Sau bảng, ghi số ký tự thực tế của Tiêu đề bài, Đường dẫ
 
 Danh sách theo số `[ẢNH n]` đã đặt trong nội dung:
 
-- **[ẢNH 1]** Cần chụp: … · Alt VI: … · Alt EN: … · Chú thích (nếu có): …
+- **[ẢNH 1]** Nội dung ảnh: … · Alt VI: … · Alt EN: … · Chú thích (nếu có): …
+  - Prompt ChatGPT: "Tạo ảnh chụp thực tế, khổ ngang tỉ lệ 3:2. … Chủ thể chính đặt ở giữa khung hình, chừa khoảng trống ở mép trên và dưới. Ánh sáng tự nhiên, sắc nét, chi tiết rõ, màu tự nhiên. Không có chữ, số hay nhãn chữ trên ảnh."
+
+Cuối Phần C luôn nhắc: tải ảnh bằng **nút Download** của ChatGPT (ảnh 1536 × 1024), đưa thẳng file đó vào trang Media; không copy, chụp màn hình hay gửi qua Zalo (ảnh bị thu nhỏ và mờ).
 
 ## Phần D: Bản tiếng Anh (tab "Tiếng Anh" sau khi tạo bài)
 

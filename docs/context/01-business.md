@@ -11,11 +11,12 @@
 | Alternate name (schema) | "43Logistics.vn" | From Rank Math config |
 | Tagline (WP) | "Vận chuyển hàng Quốc Tế" | Confirmed |
 | Header tagline | "43 Logistics - Gửi hàng đi nước ngoài!" | Confirmed |
-| Legal company name | — | `NEEDS CONFIRMATION` |
-| Tax code (MST) / business licence | — | `NEEDS CONFIRMATION` |
-| Founded | — | `NEEDS CONFIRMATION` (site first published Oct 2023) |
+| Legal company name | "Công ty TNHH Dịch vụ Thương mại Xuất nhập khẩu 43 Logistics" (cased like AV and GT; Google Maps shows it title-cased). International name (tax registry): "43 LOGISTICS IMPORT EXPORT TRADING SERVICES COMPANY LIMITED" | **Confirmed** (owner, 2026-12-09: tax registry record and Google Maps listing) |
+| Tax code (MST) / business licence | MST **0402199000**, active; registered and tax address "24 Bình Hòa 6, Phường Cẩm Lệ, TP Đà Nẵng" (matches the head office); managed by Thuế cơ sở 4 TP Đà Nẵng; main activity "Hoạt động dịch vụ hỗ trợ khác liên quan đến vận tải". Legal representative on record: not published | **Confirmed** (owner, tax registry record, 2026-12-09) |
+| Founded | Active since **2023-07-05** (tax registry) | **Confirmed** (owner, 2026-12-09) |
 | Trust numbers (years, customers, shipments) | None on the old site. The only counters ("Outlet Office", "Happy Customer", "Local Courier") are theme demo widgets on the Lorem-ipsum About pages, so they are not facts | `NEEDS CONFIRMATION` (Q-23) |
 | Domain | `https://43logistics.vn` (https, non-www) | Confirmed |
+| Not affiliated | `43logistics.com` ("43 LOGISTICS … International Courier Services") is an unrelated foreign company; answer engines confused the two in the 2026-11 GEO panel. Never link to it; disambiguate with the tax code, founding year, Đà Nẵng address and the `.vn` domain | Confirmed (owner, 2026-12-09) |
 | Sister company | Quý Nam (`https://quynam.vn`), same HCMC address "34 Nguyễn Trọng Lội, P4, Tân Bình". **Reference for site structure only** (sitemap, page types, page count, layout, feature patterns). Its facts, prices, numbers, slogans, images and wording are **not** a source for 43logistics.vn; 43L publishes only its own facts | Confirmed by owner 2026-10-21 (Q-21, clarified the same day) |
 
 ## Locations
@@ -132,6 +133,8 @@ A separate legal entity in the group. Its site is the separate repo `projects/gt
 | Warehouses | The group's six receiving warehouses, shared by 43, AV and GT: Đà Nẵng, TP.HCM, Hà Nội, Huế, Quảng Bình, Quảng Trị (Cửa Việt). Addresses are in the `offices` setting. GT presents them as the group's receiving points, not its own branches. | Confirmed (owner 2026-11-17) |
 | Nationwide receiving | GT accepts goods nationwide: customers in a province without a warehouse send by domestic courier to the nearest warehouse | Confirmed (owner 2026-11-17) |
 | Frozen goods (AV and GT) | Accepted where an approved goods rule or an owner-confirmed rate card allows it (approved goods rules: SG, MY, TH; owner-confirmed rate cards: the KR and TW frozen air tabs, and TW takes no seafood or meat) | Confirmed (owner 2026-11-17, "theo quy định hàng hoá hiện tại") |
+| US express air transit (GT) | About 5–7 flight days, counted from departure from Vietnam (an estimate, not a guarantee). Owner-approved exception to golden rule 2 for the GT blog post `/kinh-nghiem/gui-hang-di-my-bay-nhanh-5-7-ngay/` only; route pages still take transit from the rate cards | Confirmed (owner in session, 2026-12-03) |
+| Duty-inclusive sea freight (GT) | GT offers "bao thuế" (duty and import clearance handled by GT) for sea freight to Singapore and Malaysia; the scope (item types, shipment value) is set in each quote, and item surcharges from the rate tables can still apply | Confirmed (owner in session, 2026-12-03); scope details open |
 | Hours | — | `NEEDS CONFIRMATION` |
 | Brand colours | Navy #1E3250 (logo); amber #F59E0B accent from the parcel tape in the owner's photos | Navy confirmed (logo); amber is a design choice |
 

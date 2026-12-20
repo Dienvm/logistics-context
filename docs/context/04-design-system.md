@@ -121,7 +121,7 @@ Every interactive component documents: default · hover · focus-visible · pres
 
 Icons: one SVG line set (Lucide), 1.5–2 px stroke, coloured via `currentColor`. Flags: SVG, never emoji. S-01 uses simplified inline SVGs for the 8 route countries (`shared/ui/flags`), no package. Replace the old multi-colour PNG icons.
 
-Imagery: real photos first (office, warehouse, packing, team). Customer screenshots only with consent and personal data blurred. No stock photos of foreign trucks/ports pretending to be ours. Never text inside images.
+Imagery: real photos first (office, warehouse, packing, team). Customer screenshots only with consent and personal data blurred. No stock photos of foreign trucks/ports pretending to be ours. Never text inside images. Blog posts may use ChatGPT-generated images without restriction (owner 2026-12-02). Generate them 3:2 landscape (1536 × 1024) and upload the original download: body photos need ≥ 1400 px width for 2x screens, and the media uploader warns below that (app PR #120). Prompt guidance: `tools/seo-writer/knowledge/10-huong-dan-seo-geo.md` §6.
 
 ### Core primitive set (F-02)
 
