@@ -85,7 +85,10 @@ Sau khi thiết lập, kiểm tra **Bing → IndexNow**: sau một lần lưu n�
 
 ### C1. Chuẩn bị
 
-- File `data/geo-prompt-panel.csv`: 52 câu hỏi cố định × 5 công cụ = 260 dòng mỗi lần chạy. `P01`–`P20` hỏi về 43 Logistics; `P21`–`P30` (thêm 2026-11-10) hỏi về AV Logistics, GT Logistics và các câu tiếng Anh của khách ở nước ngoài; `P31`–`P40` (thêm 2026-11-11) là câu hỏi theo từ khoá cụ thể (loại hàng + nước đến + nơi gửi, ví dụ "Gửi đồ khô đi Hàn Quốc từ Đà Nẵng") và theo khu vực; `P41`–`P52` (thêm 2026-11-11) là câu hỏi địa phương quanh các kho Huế, Đồng Hới (Quảng Bình) và Cửa Việt (Quảng Trị), nơi gần như chưa có đối thủ. Mỗi địa phương có một site phụ trách: Huế → 43, Quảng Bình → GT, Quảng Trị → AV. Với `P31`–`P52`, ghi vào `notes` site nào trong 3 site được nêu (43, AV, GT) và có đúng site phụ trách không.
+- File `data/geo-prompt-panel.csv`: 80 câu hỏi cố định × 5 công cụ = 400 dòng mỗi lần chạy. `P01`–`P20` hỏi về 43 Logistics; `P21`–`P30` (thêm 2026-11-10) hỏi về AV Logistics, GT Logistics và các câu tiếng Anh của khách ở nước ngoài; `P31`–`P40` (thêm 2026-11-11) là câu hỏi theo từ khoá cụ thể (loại hàng + nước đến + nơi gửi, ví dụ "Gửi đồ khô đi Hàn Quốc từ Đà Nẵng") và theo khu vực; `P41`–`P52` (thêm 2026-11-11) là câu hỏi địa phương quanh các kho Huế, Đồng Hới (Quảng Bình) và Cửa Việt (Quảng Trị), nơi gần như chưa có đối thủ. Mỗi địa phương có một site phụ trách: Huế → 43, Quảng Bình → GT, Quảng Trị → AV. Với `P31`–`P52`, ghi vào `notes` site nào trong 3 site được nêu (43, AV, GT) và có đúng site phụ trách không.
+- P53–P80 bổ sung 28 câu tiếng Anh, nâng tổng số lên 40 câu mỗi ngôn ngữ. So sánh xu hướng lịch sử trên P01–P52 riêng. Báo cáo tỷ lệ nhắc tên và trích dẫn theo ngôn ngữ, tách câu hỏi có tên thương hiệu khỏi câu hỏi chung.
+- Với P53–P60, đối chiếu từng câu trả lời với bảng giá đang có hiệu lực. Kiểm tra phương thức, nơi gửi, loại hàng, khoảng cân, mức tính cước tối thiểu, tiền tệ và điểm kết thúc thời gian vận chuyển. Ghi rõ sai lệch vào `notes`. Không tính câu trả lời thiếu dữ liệu kiểm chứng là đúng.
+
 - 5 công cụ:
   - `chatgpt`: ChatGPT, **bật tìm kiếm web**;
   - `gemini`: Gemini hoặc Google AI Mode;
@@ -211,7 +214,7 @@ AI và công cụ tìm kiếm hạ điểm các site làm những việc trên, 
 | Sau mỗi lần deploy | Phần A (A1–A3), khoảng 10 phút | Kỹ thuật |
 | Hằng tuần | Bing Webmaster Tools và Search Console: lỗi index, IndexNow; Cloudflare Referrers | Kỹ thuật hoặc marketing |
 | Hằng tuần | `deploy/crawler-report.sh 7` (repo app, chạy trên Mac): bot nào đã ghé 3 site, trang nào được đọc nhiều. Chú ý `Claude-SearchBot`, `ClaudeBot`, `Bravebot`, `OAI-SearchBot` | Kỹ thuật |
-| Hằng tháng (tuần đầu) | Phần C: chạy 260 câu hỏi, điền CSV, tính 4 chỉ số, so với tháng trước | Marketing hoặc sale |
+| Hằng tháng (tuần đầu) | Phần C: chạy 400 lượt hỏi, điền CSV, tính 4 chỉ số, so với tháng trước | Marketing hoặc sale |
 | Hằng quý | Xem xu hướng 3 tháng; quyết định ưu tiên nội dung (FAQ, bài viết) và việc ngoài website (phần D3) | Chủ doanh nghiệp |
 | Khi đổi bảng giá hoặc quy định hàng hoá | Lưu trong admin (IndexNow tự gửi); kiểm tra lại đoạn tóm tắt trên trang tuyến | Người sửa bảng giá |
 
@@ -237,7 +240,7 @@ AI và công cụ tìm kiếm hạ điểm các site làm những việc trên, 
 
 **Đo lường (hằng tháng)**
 
-- [ ] Chạy bộ 52 câu hỏi × 5 công cụ, ghi vào `data/geo-prompt-panel.csv`
+- [ ] Chạy bộ 80 câu hỏi × 5 công cụ, lưu kết quả riêng trong `data/geo-panel-runs/`
 - [ ] Tính tỉ lệ được nhắc, được trích link, độ chính xác, vị trí; so với tháng trước
 
 ---
@@ -280,8 +283,10 @@ Admin chỉ chạy trên 43logistics.vn. Khi sửa **tuyến, bảng giá hoặc
 ### H4. Bộ câu hỏi hằng tháng
 
 - Dùng `data/geo-prompt-panel-av.csv` và `data/geo-prompt-panel-gt.csv`, cùng cách làm phần C.
-- P01–P08 nêu tên AV / GT: hỏi riêng cho từng site.
-- P09–P20 **giống hệt** bộ của 43: hỏi **một lần**, rồi ghi kết quả của cả ba công ty từ cùng câu trả lời (43 vào file của 43, AV vào file AV, GT vào file GT). Ghi `notes`: "cùng câu trả lời với panel 43".
+- Mỗi site có 40 câu tiếng Việt và 40 câu tiếng Anh trên 5 công cụ. So sánh với kỳ cũ trên cùng bộ P01–P20 và 4 công cụ ban đầu. Tách Claude và các câu mới khi báo cáo xu hướng.
+- P01–P08, P21–P26 và P53–P60 kiểm tra từng site riêng. P21–P26 của AV và GT có nội dung khác bộ 43. Khi gộp dữ liệu, dùng cả tên site, mã câu hỏi và công cụ.
+- P09–P20, P27–P52 và P61–P80 dùng chung với bộ 43. Hỏi một lần, chấm riêng từng công ty và ghi “cùng câu trả lời với panel 43” trong `notes`.
+- Với các câu về giá, kiểm tra cả mức cân áp dụng, mức tính cước tối thiểu, điểm nhận, phương thức và mốc giao hàng. Không ghép thời gian đường bay với giá đường biển.
 - Ba công ty cùng xuất hiện trong một câu trả lời là bình thường; không coi nhau là đối thủ trong cột `competitors`.
 
 ### H5. Thông tin công ty (admin, theo từng site)
