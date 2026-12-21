@@ -1,6 +1,6 @@
 # Bài viết và chuyên mục đã có trên từng site
 
-> Xuất tự động từ database ngày 2026-12-07 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
+> Xuất tự động từ database ngày 2026-12-21 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
 > Dùng để: tránh trùng chủ đề và trùng đường dẫn (slug phải khác mọi bài của cùng công ty), chọn chuyên mục có sẵn, và đặt link nội bộ tới bài đã xuất bản.
 
 ## 43 Logistics

@@ -2,6 +2,7 @@
 
 > Nguồn: `docs/context/01-business.md` (chỉ các dòng **Confirmed**). Khi chủ doanh nghiệp xác nhận thêm thông tin, cập nhật file này từ đó, đừng tự thêm.
 > Quy tắc: mỗi công ty là một pháp nhân riêng. Một bài viết cho công ty nào chỉ nói về công ty đó. Không trộn tên, kho, số liệu của công ty này vào bài của công ty khác.
+> **Ngoại lệ duy nhất (chủ doanh nghiệp 2026-12-21):** bài so sánh "5 lựa chọn gửi hàng đi {nước} tại Đà Nẵng" của 43 Logistics được giới thiệu AV Logistics và GT Logistics, mỗi công ty một link tới trang tuyến của họ, với điều kiện: ngay đoạn đầu ghi rõ AV và GT là công ty **cùng hệ thống** với 43 Logistics (dùng chung tuyến, bảng giá, kho); nêu tiêu chí so sánh; ghi thứ tự không phải bảng xếp hạng chất lượng; không dùng "nhất", "số 1", "hàng đầu"; hai lựa chọn còn lại chỉ nêu theo nhóm (bưu điện, hãng chuyển phát nhanh quốc tế), không tên, không số điện thoại, không giá, không link đối thủ. Không bao giờ trình bày AV, GT như đối thủ độc lập. Mỗi tuyến chỉ một bài dạng này, đăng riêng cho 43 (không chọn "Cả 3 công ty").
 
 ## Điều chung cho cả ba
 
