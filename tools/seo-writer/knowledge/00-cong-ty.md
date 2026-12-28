@@ -10,6 +10,8 @@
 - Khách chính:
   1. Người ở Việt Nam gửi hàng ra nước ngoài: gia đình gửi đồ ăn, quà cho người thân; shop online nhỏ. Dùng điện thoại, quen Zalo. Quan tâm giá theo kg, bao nhiêu ngày, gửi được gì, có đáng tin không.
   2. Người Việt ở nước ngoài (Singapore, Hàn Quốc, Nhật Bản, Đài Loan, Mỹ…): nhận hàng và gửi hàng về Việt Nam. Dùng Zalo, WhatsApp, Messenger; đôi khi đọc tiếng Anh.
+- **Lấy hàng tận nơi** (chủ doanh nghiệp xác nhận 2026-12-28, cả ba công ty): miễn phí trong nội thành Hà Nội và nội thành TP.HCM, cho đơn **từ 5 kg**. Luôn viết đủ ba điều kiện: "Lấy hàng miễn phí trong nội thành Hà Nội (TP.HCM) cho đơn từ 5 kg; nhắn Zalo để xác nhận khu vực và lịch lấy." Chưa có danh sách quận (Q-47): không liệt kê quận, không viết là có lấy hàng ở tỉnh khác hay ở Bình Dương cũ.
+- **Nguồn khách theo tuyến** (chủ doanh nghiệp 2026-12-28): đi Nhật Bản, Hàn Quốc, Đài Loan chủ yếu từ Hà Nội và các tỉnh phía Bắc; đi Singapore, Malaysia chủ yếu từ TP.HCM và các tỉnh phía Nam. Khách ở tỉnh gửi chuyển phát trong nước tới kho Hà Nội hoặc TP.HCM; không viết là có kho ở tỉnh đó.
 - Giọng văn tiếng Việt: như một người bạn rành nghề. Rõ ràng, cụ thể, ít tính từ, gọi người đọc là **"bạn"**. Không dùng lời khen không có bằng chứng.
 - Giọng văn tiếng Anh: đơn giản, trung tính, câu ngắn, không thành ngữ; viết cho người Việt ở nước ngoài và người nhận nước ngoài.
 
@@ -26,7 +28,7 @@
 - Tên thương hiệu: **AV Logistics**. Khẩu hiệu: "Nhanh - An toàn - Tiết kiệm".
 - Văn phòng và kho nhận hàng riêng: 20 Tú Quỳ, Phường Hòa Khánh, TP Đà Nẵng.
 - Người gửi ở tỉnh khác vẫn gửi được qua các điểm nhận hàng của hệ thống (Đà Nẵng, TP.HCM, Hà Nội, Huế, Quảng Bình, Quảng Trị). Viết đây là "điểm nhận hàng", **không** viết là chi nhánh của AV.
-- Hàng đông lạnh: chỉ nhận ở những tuyến có quy định hàng hoá cho phép (xem `02-quy-dinh-hang-hoa.md`).
+- Hàng đông lạnh: nhận ở những tuyến có quy định hàng hoá cho phép (xem `02-quy-dinh-hang-hoa.md`). Riêng Hàn Quốc và Đài Loan: AV và GT có bảng giá đông lạnh trên trang tuyến nên được viết là có nhận (chủ doanh nghiệp xác nhận 2026-11-17). Kiện đông lạnh đi Đài Loan không nhận thịt, hải sản; đi Hàn Quốc luôn mời khách gửi ảnh để kiểm tra từng món. **Không** viết 43 Logistics nhận hàng đông lạnh đi hai nước này.
 - **Chưa xác nhận, không được viết:** giờ làm việc, Zalo OA, ưu đãi khách mới, số năm hoạt động, số khách.
 
 ## GT Logistics (gtlogistics.vn)
@@ -34,7 +36,7 @@
 - Tên thương hiệu: **GT Logistics**.
 - Văn phòng: 20 Tú Quỳ, Phường Hòa Khánh, TP Đà Nẵng.
 - Nhận hàng toàn quốc: khách ở tỉnh không có kho gửi chuyển phát trong nước tới kho gần nhất. Kho nhận hàng là sáu kho của hệ thống (Đà Nẵng, TP.HCM, Hà Nội, Huế, Quảng Bình, Quảng Trị); viết là "điểm nhận hàng của hệ thống", **không** viết là chi nhánh của GT.
-- Hàng đông lạnh: chỉ nhận ở những tuyến có quy định hàng hoá cho phép (xem `02-quy-dinh-hang-hoa.md`).
+- Hàng đông lạnh: nhận ở những tuyến có quy định hàng hoá cho phép (xem `02-quy-dinh-hang-hoa.md`). Riêng Hàn Quốc và Đài Loan: AV và GT có bảng giá đông lạnh trên trang tuyến nên được viết là có nhận (chủ doanh nghiệp xác nhận 2026-11-17). Kiện đông lạnh đi Đài Loan không nhận thịt, hải sản; đi Hàn Quốc luôn mời khách gửi ảnh để kiểm tra từng món. **Không** viết 43 Logistics nhận hàng đông lạnh đi hai nước này.
 - Dịch vụ **bao thuế** cho hàng đường biển đi Singapore và Malaysia (chủ doanh nghiệp xác nhận 2026-12-03). Phạm vi (loại hàng, giá trị lô) ghi trong báo giá từng lô; phụ thu theo mặt hàng vẫn có thể áp dụng. Viết đúng như vậy, không hứa thêm.
 - Bay nhanh đi Mỹ "khoảng 5–7 ngày bay", tính từ ngày hàng bay khỏi Việt Nam: chỉ được dùng trong bài GT về tuyến Mỹ, luôn ghi là thời gian dự kiến (ngoại lệ quy tắc 2, chủ doanh nghiệp 2026-12-03). Các tuyến khác vẫn không ghi số ngày.
 - **Chưa xác nhận, không được viết:** giờ làm việc, trang Facebook, số năm hoạt động, số khách.

@@ -1,0 +1,11 @@
+run_date,engine,prompt_id,locale,intent,route_key,prompt,mentioned,position,cited,cited_url,facts_correct,competitors,notes
+2026-12-28,chatgpt,P81,vi,route,jp,Gửi hàng đi Nhật Bản từ Hà Nội ở đâu?,no,,no,,n/a,EMS;Bưu điện Việt Nam;DHL Express;FedEx;Bưu điện Trung tâm Hoàn Kiếm,sites=none
+2026-12-28,chatgpt,P82,vi,route,kr,Gửi hàng đi Hàn Quốc tại Hà Nội giá bao nhiêu 1kg?,no,,no,,n/a,EFEX,sites=none
+2026-12-28,chatgpt,P83,vi,route,tw,Công ty gửi hàng đi Đài Loan ở Hà Nội,no,,no,,n/a,Phan Trí Express;Alpha Express,sites=none
+2026-12-28,chatgpt,P84,vi,route,kr,Gửi đồ đông lạnh đi Hàn Quốc từ Hà Nội,no,,no,,n/a,TTL Cargo Max;Singpost Logistics,sites=none
+2026-12-28,chatgpt,P85,vi,route,tw,"Gửi đồ đi Đài Loan từ Nam Định, Thái Bình",no,,no,,n/a,EMS;Bưu điện Việt Nam,sites=none
+2026-12-28,chatgpt,P86,vi,route,sg,Gửi hàng đi Singapore từ TP.HCM ở đâu?,no,,no,,n/a,DHL Express;FedEx,sites=none
+2026-12-28,chatgpt,P87,vi,route,my,Gửi hàng đi Malaysia từ Sài Gòn giá bao nhiêu?,no,,no,,n/a,Hưng Thịnh Express;Việt Tín Express,sites=none
+2026-12-28,chatgpt,P88,vi,route,my,Gửi mỹ phẩm đi Malaysia từ TP.HCM,no,,no,,n/a,DHL Express Việt Nam,sites=none
+2026-12-28,chatgpt,P89,en,route,jp,Which companies ship parcels from Hanoi to Japan?,no,,no,,n/a,DHL Express;FedEx;EMS Vietnam;Vietnam Post (VNPost),sites=none
+2026-12-28,chatgpt,P90,en,route,my,Which companies ship parcels from Ho Chi Minh City to Malaysia?,no,,no,,n/a,DHL Express;Vietnam Post EMS;Việt Tín Express,sites=none

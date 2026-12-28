@@ -61,6 +61,28 @@ Chủ doanh nghiệp quyết định (2026-11-23): **bài viết đại diện c
 - **Link ra ngoài:** chỉ tới cơ quan chính thức (hải quan, cơ quan nhà nước) khi người viết đưa nguồn. Không bao giờ link sang đối thủ.
 - **Không trùng:** đọc `03-bai-viet-va-chuyen-muc.md` trước. Nếu đã có bài cùng chủ đề trên cùng công ty, báo cho người dùng và đề xuất một góc khác (thành phố khác, loại hàng khác, câu hỏi khác).
 
+### Chủ đề đã có công ty phụ trách (G-09, 2026-12-28)
+
+Mỗi dòng là một chủ đề đã giao cho **một** công ty, kể cả bài chưa đăng. Đừng viết bài khác, cho bất kỳ công ty nào, nhắm cùng từ khoá. Nếu người dùng yêu cầu, báo trùng và đề xuất góc khác.
+
+| Công ty | Từ khoá chính | Đường dẫn | Đợt |
+|---|---|---|---|
+| 43 | gửi hàng đi Nhật Bản từ Hà Nội | `gui-hang-di-nhat-ban-tu-ha-noi` | 1 |
+| AV | gửi hàng đi Hàn Quốc từ Hà Nội | `gui-hang-di-han-quoc-tu-ha-noi` | 1 |
+| GT | gửi hàng đi Đài Loan từ Hà Nội | `gui-hang-di-dai-loan-tu-ha-noi` | 1 |
+| 43 | gửi hàng đi Singapore từ TP.HCM | `gui-hang-di-singapore-tu-tphcm` | 1 |
+| GT | gửi hàng đi Malaysia từ TP.HCM | `gui-hang-di-malaysia-tu-tphcm` | 1 |
+| AV | gửi mỹ phẩm, thuốc đi Nhật từ Hà Nội | `gui-my-pham-thuoc-di-nhat-tu-ha-noi` | 2 |
+| GT | gửi đồ đông lạnh đi Hàn Quốc từ Hà Nội | `gui-do-dong-lanh-di-han-quoc-tu-ha-noi` | 2 |
+| AV | gửi đồ đông lạnh đi Đài Loan từ Hà Nội | `gui-do-dong-lanh-di-dai-loan-tu-ha-noi` | 2 |
+| AV | gửi quần áo, giày dép đi Singapore từ TP.HCM | `gui-quan-ao-giay-dep-di-singapore-tu-tphcm` | 2 |
+| AV | gửi mỹ phẩm đi Malaysia từ TP.HCM | `gui-my-pham-di-malaysia-tu-tphcm` | 2 |
+| GT | gửi đồ khô cho thực tập sinh ở Nhật từ Hải Phòng, Quảng Ninh | `gui-do-kho-di-nhat-tu-hai-phong-quang-ninh` | 3 |
+| 43 | gửi hàng đi Hàn Quốc từ Bắc Ninh, Bắc Giang, Hải Dương | `gui-hang-di-han-quoc-tu-bac-ninh-bac-giang-hai-duong` | 3 |
+| 43 | gửi đồ cho người lao động ở Đài Loan từ Nam Định, Thái Bình, Thanh Hoá, Nghệ An | `gui-do-di-dai-loan-tu-nam-dinh-thai-binh-thanh-hoa-nghe-an` | 3 |
+| GT | gửi đồ ăn, trái cây đi Singapore từ TP.HCM | `gui-do-an-trai-cay-di-singapore-tu-tphcm` | 3 |
+| 43 | gửi hàng đường biển đi Malaysia từ Bình Dương, Đồng Nai, miền Tây | `gui-hang-duong-bien-di-malaysia-tu-binh-duong-dong-nai` | 3 |
+
 ## 5. Quy tắc GEO (để AI trích dẫn)
 
 - **Câu trả lời đứng riêng được:** mỗi đoạn mở đầu của H2 và mỗi câu trả lời FAQ phải hiểu được khi bị cắt riêng ra, có đủ chủ ngữ ("43 Logistics nhận…", "Tuyến Hàn Quốc không nhận…"), không dùng "nó", "ở trên".

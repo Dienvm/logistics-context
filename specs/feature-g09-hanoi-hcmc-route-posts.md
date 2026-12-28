@@ -1,7 +1,9 @@
 ---
 title: Win Hanoi and HCMC senders with city route posts
 type: feature
-status: approved
+status: in_implementation
+branch: feat/g09-hanoi-hcmc-route-posts
+implementation_pr: https://github.com/Dienvm/43logistics.vn/pull/132, https://github.com/Dienvm/gtlogistics.vn/pull/30
 owner_repo: both
 roadmap: G-09
 priority: must-have

@@ -31,6 +31,10 @@
 | Quảng Trị (warehouse / collection point) | "Thôn Tân Lộc, Xã Cửa Việt" | **Confirmed** by the owner, 2026-10-26 |
 | Overseas | Singapore → VN page mentions "kho Singapore" (receive, sort, repack) | Address `NEEDS CONFIRMATION` |
 
+**Free home pickup** (**Confirmed** by the owner, 2026-12-28, for 43, AV and GT): free in inner-city Hà Nội and inner-city TP.HCM for orders **from 5 kg**. The district list is open (Q-47), so copy always says the area and time are confirmed on Zalo. No pickup is confirmed in any other province.
+
+**Where senders come from** (owner, 2026-12-28): Japan, South Korea and Taiwan mostly from Hà Nội and the north (Hải Phòng, Quảng Ninh, Bắc Ninh, Bắc Giang, Hải Dương, Nam Định, Thái Bình, Thanh Hoá, Nghệ An); Singapore and Malaysia mostly from TP.HCM and the south (Bình Dương, Đồng Nai, miền Tây). Provinces send by domestic courier to the Hà Nội or TP.HCM warehouse. 43 uses 0979 222 357 for both cities.
+
 ## Contact channels
 
 | Channel | Value | Notes |
@@ -73,7 +77,7 @@ Common rules shown on many pages:
 
 The route pages publish the owner's live-site content, rewritten, from `projects/43logistics.vn/data/seed/route-content.json`:
 - **Confirmed:** (a) "CSKH 24/7"; (d) accepted goods per route as listed on the live site, including medicine, cosmetics and fresh food (as approved `goods_rules`); (f) free home delivery (KR/TW/JP over 5 kg) and the per-route price notes.
-- **Not confirmed, so not published:** (b) insurance/compensation promises (Q-09); (c) a Hà Nội warehouse (Q-02); (e) carrier names (DHL/UPS/FedEx, Q-08).
+- **Not confirmed, so not published:** (b) insurance/compensation promises (Q-09); (c) a Hà Nội warehouse (Q-02; superseded: **confirmed** on 2026-10-26, see Locations); (e) carrier names (DHL/UPS/FedEx, Q-08).
 - **Never published:** counterfeit goods, unlabelled cosmetics, links to other companies, unconfirmed services (checkout/order/permit, marketplace buying).
 
 ## Audience (confirmed for the rebuild)
