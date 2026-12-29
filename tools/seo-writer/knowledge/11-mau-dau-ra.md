@@ -48,12 +48,12 @@ Quy trình trong admin: tạo bài tiếng Việt → trong trang sửa bài b�
 
 ## Phần E: Danh sách tự kiểm (agent tự đánh dấu)
 
-- [ ] Bài về một tuyến có giá công khai: có bảng giá chép nguyên văn từ `05-bang-gia-theo-tuyen.md`, dòng "Giá tham khảo, cập nhật ngày …" và link `#route-rates` của đúng công ty
+- [ ] Bài về một tuyến có giá công khai: có dòng `[[rates: mã-thẻ-giá]]`, hoặc bảng giá chép nguyên văn từ `05-bang-gia-theo-tuyen.md`, dòng "Giá tham khảo, cập nhật ngày …" và link `#route-rates` của đúng công ty
 - [ ] Không có số ngày vận chuyển; không có giá nào ngoài bảng đã chép; bảng chỉ dùng cho giá và phụ thu
 - [ ] Không có `#` (H1), không có mục lục viết tay, không có HTML
 - [ ] Không có link liên hệ, số điện thoại trong nội dung
 - [ ] H2/H3 dạng câu hỏi; mỗi H2 mở đầu bằng câu trả lời trực tiếp
-- [ ] Có "Tóm tắt nhanh" và "Câu hỏi thường gặp" (5–8 câu)
+- [ ] Có "Tóm tắt nhanh" và "Câu hỏi thường gặp" (12–15 câu cho bài về một tuyến, 5–8 câu cho bài khác)
 - [ ] 3–6 link nội bộ đúng công ty, chỉ tới trang và bài đang hiển thị
 - [ ] Mọi điều về hàng hoá có trong quy định đã duyệt của tuyến; mọi điều về công ty có trong `00-cong-ty.md`
 - [ ] Không lời khen không bằng chứng, không tên hay link đối thủ
