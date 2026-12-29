@@ -78,7 +78,7 @@ One row = one search intent. No other post in the matrix or already published ma
 
 ### Rate cards and surcharges per post (binding)
 
-| Posts | Cards to copy | Lists to copy |
+| Posts | Cards to show | Lists shown with them |
 |---|---|---|
 | 1, 6, 11 | jp "Bay · Việt Nam" | none |
 | 2 | kr dry Hà Nội, kr frozen Hà Nội | kr "Phí khác" |
@@ -120,12 +120,12 @@ Coverage and distribution:
 Content that closes the order:
 
 - [ ] **AC-05** Given a post, then the first paragraph (2–3 sentences) answers the main query with the company name, sending city or provinces, destination, and how goods reach the warehouse.
-- [ ] **AC-06** Given a post, then it has "Tóm tắt nhanh", 5–8 question H2s, a numbered sending process, and "Câu hỏi thường gặp" with 5–8 `###` questions, including one about where to drop off or have goods collected and one about how the charge is calculated. The EN version uses "At a glance" and "Frequently asked questions".
-- [ ] **AC-07** Given a post, then it shows exactly the cards and lists of the binding table, copied verbatim from a knowledge export made the same day, followed by "Giá tham khảo, cập nhật ngày …" ("Reference prices, updated …" in EN) and a link to its own site's route page `#route-rates`, plus the qualification sentences of that section.
+- [ ] **AC-06** Given a post, then it has "Tóm tắt nhanh", 5–8 question H2s, a numbered sending process, and "Câu hỏi thường gặp" with 12–15 `###` questions answered in detail (owner 2026-12-29), including one about where to drop off or have goods collected and one about how the charge is calculated. The EN version uses "At a glance" and "Frequently asked questions".
+- [ ] **AC-07** Given a post, then it shows exactly the cards of the binding table, rendered live in the route page's own price panel through a `[[rates: card-key]]` line (owner 2026-12-29; replaces the copied tables), with the linked surcharge lists, the updated date and a link to its own site's route page `#route-rates`, plus the qualification sentences of that section. An amount quoted in an FAQ answer carries the date of the price list.
 - [ ] **AC-08** Given a post, then it links to its route page, the calculator, the goods page and 1–2 published posts of the same site, and every link answers 200 without a redirect. From wave 2 on, a support post does not link to another company's head post.
-- [ ] **AC-09** Given a post, then it states no transit days, no unconfirmed fact, no superlative, no competitor name, and no goods as accepted unless `02-quy-dinh-hang-hoa.md` allows it for that route or, for frozen goods to kr and tw in AV and GT posts, the confirmed frozen exception does. Post #8 states that frozen consignments take no seafood or meat, and does not extend that to dried seafood.
+- [ ] **AC-09** Given a post, then its written text states no transit days (the live price panel shows the card's own value), no unconfirmed fact, no superlative, no competitor name, and no goods as accepted unless `02-quy-dinh-hang-hoa.md` allows it for that route or, for frozen goods to kr and tw in AV and GT posts, the confirmed frozen exception does. Post #8 states that frozen consignments take no seafood or meat, and does not extend that to dried seafood.
 - [ ] **AC-10** Given origin-side pickup in any of the 15 posts or the five 43 route pages, then it uses the confirmed wording above (free, inner-city, from 5 kg, area confirmed on Zalo). It is never mixed up with home or store delivery at the destination.
-- [ ] **AC-11** Given a published post, then it has a cover image with no text in it, alt text in both languages, and valid `BlogPosting` + `FAQPage` JSON-LD whose questions match the visible ones.
+- [ ] **AC-11** Given a published post, then it has a cover banner in its own company's brand (warehouse scene, at most one person in side profile, face not recognisable) carrying the logo, message, phone number and address (owner 2026-12-29, exception to golden rule 3 for post covers; no price or transit time in the image), alt text in both languages, and valid `BlogPosting` + `FAQPage` JSON-LD whose questions match the visible ones.
 
 Route pages:
 
@@ -173,8 +173,8 @@ New prompts: P81 "Gửi hàng đi Nhật Bản từ Hà Nội ở đâu?", P82 "
 
 ### Golden-rule checks
 
-- **1, 2:** only Confirmed facts; copied tables are dated and link to `#route-rates`; no transit days. After any price change, all 15 posts need their tables corrected by hand.
-- **3, 4:** no text in images; metadata, one H1, JSON-LD, breadcrumbs and the Zalo CTA come from the existing post template.
+- **1, 2:** only Confirmed facts; prices come live from the rate cards and link to `#route-rates`. After any price change, only the dated amounts in FAQ answers need correcting by hand.
+- **3, 4:** text in images only on the post cover banner (owner 2026-12-29), and everything it says also stands as text in the post; metadata, one H1, JSON-LD, breadcrumbs and the Zalo CTA come from the existing post template.
 - **8:** no client JS is added.
 - **12:** no contact links in bodies, so `/go` tracking stays correct.
 - **15:** no `.env` value or customer data in posts, docs or PRs.
@@ -185,6 +185,7 @@ New prompts: P81 "Gửi hàng đi Nhật Bản từ Hà Nội ở đâu?", P82 "
 - **Q-47 (new):** the district list for free pickup, and whether the former Bình Dương area counts as inner-city TP.HCM after the 2025 merger. Placeholder: "nhắn Zalo để xác nhận khu vực".
 - **Q-22, Q-30:** frozen goods for 43 and the overlapping Singapore surcharges stay open; the matrix and the binding table avoid both.
 - **Q-31:** without Google Business Profiles, posts compete in organic and AI results but not in the map pack.
+- Risk: the `[[rates: …]]` line shows as plain text on a build without the marker code. Mitigation: deploy the site first, then publish its posts.
 - Risk: three sites covering the same pair can still compete. Mitigation: one head post per pair, AC-03, AC-04, three waves.
 - Risk: thin city-swap pages look like doorway pages. Mitigation: a distinct goods or sender angle per row, and the origin's own rate card and surcharges.
 - Risk: the shared database is production. Every `--apply` needs a dry run and the owner's go-ahead.
@@ -196,13 +197,13 @@ New prompts: P81 "Gửi hàng đi Nhật Bản từ Hà Nội ở đâu?", P82 "
 - Seed needs: live rate cards, exported on the day each wave is written.
 - Before wave 1: add P81–P90, run them (baseline), and export Search Console queries for the three sites.
 - Steps per wave, run from `projects/43logistics.vn`:
-  1. Run the knowledge export; compare every copied table with it, cell by cell.
+  1. Compare every rendered price panel with the same card on the route page, and every amount in the FAQ answers with the panel.
   2. Editorial check of each translation against AC-02 and AC-04–AC-10 and the decision table; record it as a checklist in the PR.
   3. Run a throwaway read-only shingle script on the live bodies plus the wave (AC-03).
   4. `grep` the bodies for phone numbers, `/go/`, `zalo.me`, "ngày làm việc", sister-company names and superlatives. Expected: no hits.
   5. Dry-run `pnpm db:add-posts 43l data/seed`, `pnpm db:add-posts av data/seed/sites/av` and `pnpm db:add-posts gt ../gtlogistics.vn/data/seed/sites/gt`, as the wave needs. Compare `added` with the exact set. An empty list usually means a wrong path.
   6. After the owner's approval: `--apply`, attach covers, then revalidate the `posts` tag in each site's container. `/llms.txt` can be up to an hour behind through its HTTP cache.
-  7. Open one post per site at 360, 768 and 1280 px in vi and en: the table scrolls in its box, the contact box is visible. Axe DevTools: zero serious or critical issues.
+  7. Open one post per site at 360, 768 and 1280 px in vi and en: the price panel fits or scrolls in its box, the contact box is visible. Axe DevTools: zero serious or critical issues.
 - Evidence recorded per wave:
 
   | Criteria | Evidence |

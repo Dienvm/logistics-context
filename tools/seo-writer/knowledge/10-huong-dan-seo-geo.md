@@ -17,6 +17,7 @@ GEO (Generative Engine Optimization) nghĩa là viết sao cho ChatGPT, Claude, 
 | `> trích` | Khối trích dẫn |
 | `[chữ](/gui-hang-di-han-quoc/)` | Link nội bộ (đường dẫn bắt đầu bằng `/`) |
 | Bảng `| a | b |` (dòng thứ hai `|---|---:|`) | Bảng, cuộn ngang được trên điện thoại. **Chỉ dùng cho bảng giá và phụ thu** (mục 2); các so sánh khác vẫn dùng danh sách |
+| `[[rates: air-vn]]` (một dòng riêng) | Bảng giá **lấy trực tiếp** từ admin, trình bày như trang tuyến (mục 2) |
 | Thẻ HTML, `<!-- -->` | Hiện thành chữ thường, **không dùng** |
 | `![alt](url)` | Chỉ hiện ảnh của kho media. Người viết chèn bằng nút **Chèn ảnh** |
 
@@ -27,6 +28,10 @@ GEO (Generative Engine Optimization) nghĩa là viết sao cho ChatGPT, Claude, 
 ## 2. Bảng giá trong bài viết về một tuyến
 
 Chủ doanh nghiệp quyết định (2026-11-23): **bài viết đại diện cho một tuyến phải có bảng giá của tuyến đó**, chép từ `05-bang-gia-theo-tuyen.md`. Đây là bản sao tham khảo của bảng giá trong admin, nên bài phải ghi rõ ngày và luôn dẫn tới trang báo giá thật.
+
+**Cách nên dùng (chủ doanh nghiệp, 2026-12-29):** thay vì chép bảng, đặt một dòng riêng `[[rates: <mã thẻ giá>]]` (nhiều thẻ: cách nhau bằng dấu phẩy, tối đa cho đúng nơi gửi của bài). Trang bài viết hiện đúng khung giá của trang tuyến: giá, phí giao, thời gian, ví dụ tổng tiền, phụ thu, bảo hiểm, ngày cập nhật và link trang tuyến. Giá tự đổi theo admin. Mã thẻ giá nằm trong trang quản lý giá; ví dụ Nhật `air-vn`, Đài Loan từ Hà Nội `air-dry-hn`, Singapore từ TP.HCM `air-hcm, sea-vn`. Khi dùng dòng này thì bỏ qua các bước chép bảng, ghi chú và hai dòng "Giá tham khảo" bên dưới. Số tiền nêu trong câu trả lời FAQ phải ghi "theo bảng giá ngày …" và sửa tay khi đổi giá.
+
+Cách chép bảng dưới đây chỉ dùng khi không biết mã thẻ giá:
 
 - **Có giá khi nào:** tuyến của bài có mục trong `05-bang-gia-theo-tuyen.md`. Tuyến không có ở đó (chưa xác nhận hoặc không công khai giá): không đưa giá, chỉ dẫn tới trang tuyến.
 - **Đặt ở đâu:** trong mục H2 về giá, ví dụ `## Bảng giá gửi hàng đi Mỹ bao nhiêu?`. Câu đầu trả lời ngắn (hình thức, kho gửi, cách đọc bảng), rồi đến bảng.
@@ -48,7 +53,7 @@ Chủ doanh nghiệp quyết định (2026-11-23): **bài viết đại diện c
    - có 1–3 H3 khi cần chia nhỏ (cũng dạng câu hỏi hoặc cụm danh từ rõ nghĩa);
    - đoạn văn ngắn (2–4 câu), dùng danh sách khi liệt kê.
 4. **`## Quy trình gửi hàng`** (khi phù hợp): danh sách đánh số từng bước.
-5. **`## Câu hỏi thường gặp`** (bản tiếng Anh: `## Frequently asked questions`): 5–8 câu, mỗi câu là một `###` dạng câu hỏi, trả lời 2–4 câu, tự đứng được (không viết "như trên"). Giữ đúng tên mục và cấp tiêu đề: website tự đọc mục này thành dữ liệu FAQ cho Google và trợ lý AI (G-08). Mỗi câu trả lời nên gói trong một đoạn văn: với câu hỏi cuối, chỉ đoạn đầu tiên được lấy vào dữ liệu.
+5. **`## Câu hỏi thường gặp`** (bản tiếng Anh: `## Frequently asked questions`): 12–15 câu cho bài về một tuyến, 5–8 câu cho bài khác (chủ doanh nghiệp, 2026-12-29), mỗi câu là một `###` dạng câu hỏi, trả lời chi tiết 3–6 câu (dưới 1.000 ký tự), tự đứng được (không viết "như trên"). Giữ đúng tên mục và cấp tiêu đề: website tự đọc mục này thành dữ liệu FAQ cho Google và trợ lý AI (G-08). Mỗi câu trả lời nên gói trong một đoạn văn: với câu hỏi cuối, chỉ đoạn đầu tiên được lấy vào dữ liệu.
 6. **Đoạn kết 1–2 câu**, dẫn tới trang tuyến hoặc trang Tính cước. Không nhắc lại toàn bộ bài.
 
 Độ dài: **1.500–2.500 chữ** cho bài tiếng Việt (bài tổng hợp nhiều tuyến có thể tới 3.000). Không độn chữ: mỗi đoạn phải trả lời một câu hỏi.
@@ -101,7 +106,8 @@ Mỗi dòng là một chủ đề đã giao cho **một** công ty, kể cả b�
   `[ẢNH 1: <mô tả ảnh cần chụp>]`
   Người viết bôi đen cả dòng này, bấm **Chèn ảnh**, tải ảnh lên: dòng đánh dấu được thay bằng ảnh đúng chỗ. Tải nhiều ảnh một lần thì ảnh đầu thay dòng đang bôi đen, các ảnh còn lại nối xuống cuối bài.
 - Với mỗi ảnh, đưa ra: mô tả cần chụp; **alt tiếng Việt** và **alt tiếng Anh** (mô tả đúng nội dung ảnh, 8–15 chữ, có từ khoá khi tự nhiên, không bắt đầu bằng "ảnh"/"hình"); chú thích ngắn nếu cần.
-- Không có chữ trong ảnh (giá, tên nước, tiêu đề phải là chữ trên trang). Ảnh khách hàng chỉ dùng khi khách đồng ý và đã che thông tin cá nhân (tên, số điện thoại, địa chỉ trên nhãn).
+- **Ảnh bìa (chủ doanh nghiệp, 2026-12-29):** banner theo màu và logo của đúng công ty, cảnh kho hàng, tối đa một người ở góc nghiêng và không rõ mặt; có thông điệp, số điện thoại và địa chỉ kho. Không ghi giá hay số ngày lên banner. Khi dùng ChatGPT chỉ tạo **ảnh nền không chữ**; logo và chữ ghép sau.
+- Ảnh trong thân bài không có chữ (giá, tên nước, tiêu đề phải là chữ trên trang). Ảnh khách hàng chỉ dùng khi khách đồng ý và đã che thông tin cá nhân (tên, số điện thoại, địa chỉ trên nhãn).
 
 ### Prompt ChatGPT để ảnh nét trên website
 
