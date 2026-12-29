@@ -1,6 +1,6 @@
 # Thuật ngữ VI ↔ EN
 
-> Xuất tự động từ database ngày 2026-12-28 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
+> Xuất tự động từ database ngày 2026-12-29 bằng `tools/seo-writer/scripts/export-knowledge.mjs`. Đừng sửa tay: chạy lại script rồi tải lại file lên Claude Project.
 
 
 Use these terms consistently in UI strings, content and machine-translation prompts.
