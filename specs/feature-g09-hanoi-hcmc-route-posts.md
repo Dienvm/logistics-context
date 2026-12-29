@@ -3,7 +3,7 @@ title: Win Hanoi and HCMC senders with city route posts
 type: feature
 status: in_implementation
 branch: feat/g09-hanoi-hcmc-route-posts
-implementation_pr: https://github.com/Dienvm/43logistics.vn/pull/132, https://github.com/Dienvm/gtlogistics.vn/pull/30, https://github.com/Dienvm/43logistics.vn/pull/133, https://github.com/Dienvm/gtlogistics.vn/pull/31
+implementation_pr: https://github.com/Dienvm/43logistics.vn/pull/132, https://github.com/Dienvm/gtlogistics.vn/pull/30, https://github.com/Dienvm/43logistics.vn/pull/133, https://github.com/Dienvm/gtlogistics.vn/pull/31, https://github.com/Dienvm/43logistics.vn/pull/134, https://github.com/Dienvm/gtlogistics.vn/pull/32
 owner_repo: both
 roadmap: G-09
 priority: must-have
@@ -74,7 +74,7 @@ One row = one search intent. No other post in the matrix or already published ma
 | 14 | `sending-food-fruit-to-singapore-from-ho-chi-minh-city` | Which foods are accepted, and which carry a surcharge? | #4; 43 `gui-yen-my-pham-thuoc-di-singapore` |
 | 15 | `sea-freight-to-malaysia-from-binh-duong-dong-nai` | Is my shipment big enough for sea freight from TP.HCM? | #5; GT `gui-hang-di-singapore-malaysia-duong-bien-bao-thue` |
 
-**Exact set per wave.** Wave 1: 43 #1 #4, AV #2, GT #3 #5. Wave 2: AV #6 #8 #9 #10, GT #7. Wave 3: 43 #12 #13 #15, GT #11 #14. Published: wave 1 and wave 2, both 2026-12-29 (owner approved each wave with its covers).
+**Exact set per wave.** Wave 1: 43 #1 #4, AV #2, GT #3 #5. Wave 2: AV #6 #8 #9 #10, GT #7. Wave 3: 43 #12 #13 #15, GT #11 #14. Published: waves 1, 2 and 3, all 2026-12-29 (owner approved each wave with its covers).
 
 ### Rate cards and surcharges per post (binding)
 
