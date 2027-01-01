@@ -1,0 +1,91 @@
+run_date,engine,prompt_id,locale,intent,route_key,prompt,mentioned,position,cited,cited_url,facts_correct,competitors,notes
+2027-01-01,claude,P01,vi,brand,,"43 Logistics là công ty gì, ở đâu?",no,,no,,n/a,R3 Logistics;CJ Logistics,sites=none
+2027-01-01,claude,P02,vi,brand,,43logistics.vn gửi hàng đi những nước nào?,no,,no,,n/a,ISO Logistics;Việt An Express;DHL;FedEx;UPS,sites=none
+2027-01-01,claude,P03,vi,brand,,43 Logistics gửi hàng quốc tế có uy tín không?,no,,no,,n/a,ISO Logistics;Viet An Express;3A Express;Bảo Trang Express,sites=none
+2027-01-01,claude,P04,en,brand,,What does 43 Logistics in Da Nang do?,no,,no,,n/a,Crane Worldwide Logistics;Danalog;Transimex;SEKO Logistics,sites=none
+2027-01-01,claude,P05,vi,facts,sg,Gửi hàng đi Singapore qua 43 Logistics giá bao nhiêu một kg và mất mấy ngày?,no,,no,,n/a,DHL;FedEx;Ninja Van;Easyship,sites=none
+2027-01-01,claude,P06,vi,facts,kr,Gửi hàng đi Hàn Quốc qua 43 Logistics có gửi được mỹ phẩm không?,no,,no,,n/a,DHL;FedEx;GHTK,sites=none
+2027-01-01,claude,P07,vi,facts,tw,Hàng cấm gửi đi Đài Loan gồm những gì?,no,,no,,n/a,DHL;Japan Post;Australia Post,sites=none
+2027-01-01,claude,P08,en,facts,sg-vn,How long does shipping from Singapore to Vietnam take with 43 Logistics?,no,,no,,n/a,SingPost;FedEx;DHL;Flexport;Easyship,sites=none
+2027-01-01,claude,P09,vi,route,sg,Gửi hàng đi Singapore từ Đà Nẵng ở đâu rẻ và uy tín?,no,,no,,n/a,UPS;DHL;FedEx;ISO Logistics;Cường Phát;PCS;Manda Express;3A Express,sites=none
+2027-01-01,claude,P10,vi,route,kr,Dịch vụ gửi hàng đi Hàn Quốc ở TP.HCM nào tốt?,no,,no,,n/a,EMS Việt Nam;DHL Express;Việt An Express;GLEXPRESS,sites=none
+2027-01-01,claude,P11,vi,route,jp,Gửi hàng đi Nhật Bản giá rẻ ở đâu?,no,,no,,n/a,GHN;DHL;Dimex Logistics;Bưu điện,sites=none
+2027-01-01,claude,P12,vi,route,jp,Cách gửi đồ ăn khô đi Nhật Bản cho người thân,no,,no,,n/a,GHN;DHL,sites=none
+2027-01-01,claude,P13,vi,route,tw,"Gửi hàng đi Đài Loan mất bao lâu, công ty nào làm?",no,,no,,n/a,Bình An Express;Viet An Express;DHL;Sải Cánh Express;SF Express;NEXT IN EXPRESS;EMS;FedEx,sites=none
+2027-01-01,claude,P14,vi,route,my,Gửi hàng đi Malaysia ở Đà Nẵng,no,,no,,n/a,Viet An Express;Quý Nam;Gateway Express;DHL;GHN,sites=none
+2027-01-01,claude,P15,vi,route,th,Gửi hàng đi Thái Lan giá bao nhiêu một kg?,no,,no,,n/a,GHN;GHTK;Viettel Post;DHL;FedEx,sites=none
+2027-01-01,claude,P16,vi,route,us,"Gửi hàng từ Việt Nam đi Mỹ, công ty nào uy tín?",no,,no,,n/a,DHL;UPS;FedEx;TNT;Viettel Post;VNPost;GHN;Alpha Express,sites=none
+2027-01-01,claude,P17,vi,route,sg-vn,Gửi hàng từ Singapore về Việt Nam ở đâu?,no,,no,,n/a,DHL;EasyParcel;UPS,sites=none
+2027-01-01,claude,P18,vi,local,,Công ty gửi hàng quốc tế ở Đà Nẵng,no,,no,,n/a,DHL;TNT;FedEx;GHN;Đà Nẵng POST;Hoàng Hà;Saigonship,sites=none
+2027-01-01,claude,P19,en,route,sg,cheap parcel shipping from Vietnam to Singapore,no,,no,,n/a,Eurosender;EasyParcel;Easyship;Ninja Van;DHL;FedEx,sites=none
+2027-01-01,claude,P20,en,route,kr,best way to send a package from Vietnam to South Korea,no,,no,,n/a,Eurosender;Easyship;Gateway Express;DHL;FedEx;UPS;Fluent Cargo,sites=none
+2027-01-01,claude,P21,vi,brand,,"AV Logistics Đà Nẵng là công ty gì, gửi hàng đi những nước nào?",no,,no,,n/a,FedEx;DHL;ALS;3A Express;ISO Logistics,sites=none
+2027-01-01,claude,P22,vi,facts,sg,Gửi hàng đi Singapore qua AV Logistics giá bao nhiêu một kg?,no,,no,,n/a,Gateway Express;Ninja Van;FedEx;DSV,sites=none
+2027-01-01,claude,P23,vi,brand,,"GT Logistics Đà Nẵng là công ty gì, gửi hàng đi những nước nào?",no,,no,,n/a,Saigonship,sites=none
+2027-01-01,claude,P24,vi,facts,us,Gửi hàng đi Mỹ qua GT Logistics giá bao nhiêu và mất mấy ngày?,no,,no,,n/a,GHN;FedEx,sites=none
+2027-01-01,claude,P25,en,brand,,"What is GT Logistics (gtlogistics.vn) in Da Nang, Vietnam?",no,,no,,n/a,Danalog;Tan Cang Da Nang Logistics;Gemadept;Crane Worldwide,sites=none
+2027-01-01,claude,P26,en,brand,,"What is AV Logistics (avlogistics.vn) in Da Nang, Vietnam?",no,,no,,n/a,Danalog;Crane Worldwide;Tan Cang Da Nang;DSV,sites=none
+2027-01-01,claude,P27,en,route,eu,"How can I send a 10 kg parcel from Vietnam to Ireland, and what does it cost per kg?",no,,no,,n/a,Eurosender;Parcel2Go;Easyship;FedEx,sites=none
+2027-01-01,claude,P28,en,route,us,"door-to-door parcel shipping from Vietnam to the USA, price per kg",no,,no,,n/a,UPS;FedEx;DHL;Vietnam Post;Indochina Post;Easyship,sites=none
+2027-01-01,claude,P29,en,route,au,"Which companies ship parcels from Da Nang, Vietnam to Australia?",no,,no,,n/a,Eurosender;DHL Express;Easyship;Australia Post;Interparcel;Pack & Send;Ice Cargo,sites=none
+2027-01-01,claude,P30,en,local,,international parcel forwarder in Da Nang that I can contact on WhatsApp,no,,no,,n/a,Vien Duong Logistics;Huy Trung;Thanh Danh Cargo;DHL;FedEx,sites=none
+2027-01-01,claude,P31,vi,route,kr,Gửi đồ khô đi Hàn Quốc từ Đà Nẵng,no,,no,,n/a,Thephong Logistics;Việt An Express;DHL,sites=none owner=43 match=no
+2027-01-01,claude,P32,vi,route,kr,Gửi đồ đông lạnh đi Hàn Quốc từ Đà Nẵng ở đâu?,no,,no,,n/a,Thephong Logistics;Việt An Express;GETSS;DHL,sites=none owner=GT match=no
+2027-01-01,claude,P33,vi,route,tw,"Gửi bánh lọc, bánh gai đi Đài Loan từ Huế được không?",no,,no,,n/a,GHN,sites=none owner=AV match=no
+2027-01-01,claude,P34,vi,route,tw,Gửi đồ khô đi Đài Loan từ Quảng Bình,no,,no,,n/a,Bình An Express;Viet An Express,sites=none owner=AV match=no
+2027-01-01,claude,P35,vi,facts,sg,Gửi yến sào đi Singapore có bị phụ thu không?,no,,no,,n/a,Gateway Express;DHL,sites=none owner=43 match=no
+2027-01-01,claude,P36,vi,route,sg,Gửi hàng đi Singapore từ Đà Nẵng giá bao nhiêu 1kg?,no,,no,,n/a,GHN;DHL;FedEx;UPS;VNPost;Ninja Van,sites=none owner=43 match=no
+2027-01-01,claude,P37,vi,route,au,Gửi hàng đi Úc từ Đà Nẵng,no,,no,,n/a,DHL;FedEx;UPS;Fast Express;3A Express;Việt Cargo,sites=none
+2027-01-01,claude,P38,vi,route,kr-vn,Gửi hàng từ Hàn Quốc về Đà Nẵng,no,,no,,n/a,EMS;DHL;FedEx;Thephong Logistics,sites=none
+2027-01-01,claude,P39,vi,local,,"Gửi hàng đi nước ngoài ở Hòa Khánh, Liên Chiểu",no,,no,,n/a,GHTK;GHN;FedEx;DHL;3A Express,sites=none
+2027-01-01,claude,P40,vi,local,,"Gửi hàng đi nước ngoài ở Cẩm Lệ, Đà Nẵng",no,,no,,n/a,GHN;Viettel Post;FedEx;Viet An Express;3A Express,sites=none owner=43 match=no
+2027-01-01,claude,P41,vi,local,,Gửi hàng đi nước ngoài ở Huế,no,,no,,n/a,VNPost;GHN;FedEx;UPS;DHL,sites=none owner=43 match=no
+2027-01-01,claude,P42,vi,route,us,Gửi hàng đi Mỹ từ Huế,no,,no,,n/a,DHL;FedEx;VNPost,sites=none owner=43 match=no
+2027-01-01,claude,P43,vi,route,kr,Gửi hàng đi Hàn Quốc từ Huế,no,,no,,n/a,VNPost;DHL;Việt An Express;GHN,sites=none owner=43 match=no
+2027-01-01,claude,P44,vi,facts,tw,"Gửi mè xửng, ruốc Huế đi Đài Loan được không?",no,,no,,n/a,,sites=none owner=43 match=no
+2027-01-01,claude,P45,vi,local,,"Gửi hàng đi nước ngoài ở Đồng Hới, Quảng Bình",no,,no,,n/a,VNPost;FedEx;DHL;GHN,sites=none owner=GT match=no
+2027-01-01,claude,P46,vi,route,kr,Gửi hàng đi Hàn Quốc từ Quảng Bình,no,,no,,n/a,VNPost;DHL;GHN,sites=none owner=GT match=no
+2027-01-01,claude,P47,vi,route,tw,Gửi đồ cho người thân đi xuất khẩu lao động Đài Loan từ Quảng Bình,no,,no,,n/a,VNPost;DHL;FedEx,sites=none owner=GT match=no
+2027-01-01,claude,P48,vi,local,,Gửi hàng đi nước ngoài ở Quảng Trị,no,,no,,n/a,GHN;GHTK;DHL;FedEx,sites=none owner=AV match=no
+2027-01-01,claude,P49,vi,route,tw,"Gửi hàng đi Đài Loan từ Đông Hà, Quảng Trị",no,,no,,n/a,GHN;DHL,sites=none owner=AV match=no
+2027-01-01,claude,P50,vi,facts,kr,"Gửi cá khô, mực khô đi Hàn Quốc từ Cửa Việt",no,,no,,n/a,DHL Express;Việt An Express,sites=none owner=AV match=no
+2027-01-01,claude,P51,en,route,us,"parcel shipping from Hue, Vietnam to the USA",no,,no,,n/a,Eurosender;DHL;Easyship,sites=none owner=43 match=no
+2027-01-01,claude,P52,en,local,,"international shipping warehouse in Quang Tri or Quang Binh, Vietnam",no,,no,,n/a,SEKO Logistics;Dimerco;AIT Worldwide;DHL,sites=none owner=AV or GT match=no
+2027-01-01,claude,P53,en,facts,sg,How much does 43 Logistics charge for 5 kg from Da Nang to Singapore by air?,no,,no,,n/a,Ninja Logistics;Flexport;iContainers;Aramex;DSV;FedEx,sites=none
+2027-01-01,claude,P54,en,facts,sg,Which weights qualify for the lowest 43 Logistics air rate from Vietnam to Singapore?,no,,no,,n/a,Ninja Van;Easyship;Flexport;FedEx;UPS,sites=none
+2027-01-01,claude,P55,en,facts,sg-vn,What is the minimum amount billed for a 1 kg parcel from Singapore to Vietnam with 43 Logistics?,no,,no,,n/a,Ninja Van;FreightAmigo;Easyship;DHL,sites=none
+2027-01-01,claude,P56,en,facts,sg-vn,Does the cheapest 43 Logistics sea rate from Singapore to Vietnam apply to a 10 kg box?,no,,no,,n/a,FreightAmigo;Globy;Flexport;Indochina Post,sites=none
+2027-01-01,claude,P57,en,facts,sg-vn,Does the air transit estimate from Singapore to Vietnam include home delivery with 43 Logistics?,no,,no,,n/a,Flexport;FreightAmigo;DHL;Easyship,sites=none
+2027-01-01,claude,P58,en,facts,jp,How is a 10 kg parcel to Japan priced by 43 Logistics?,no,,no,,n/a,Japan Post;FedEx,sites=none
+2027-01-01,claude,P59,en,facts,kr,How does 43 Logistics calculate volumetric weight for South Korea?,no,,no,,n/a,SF Express;DHL;FedEx;UPS,sites=none
+2027-01-01,claude,P60,en,facts,tw,Does 43 Logistics include local delivery in its Taiwan rates?,no,,no,,n/a,DHL;FedEx;UPS;Asian Tigers,sites=none
+2027-01-01,claude,P61,en,route,sg,Who can ship a 20 kg box from Ho Chi Minh City to Singapore?,no,,no,,n/a,Flexport;FreightAmigo;FedEx;DHL;Easyship,sites=none
+2027-01-01,claude,P62,en,route,sg,Compare air and sea shipping from Vietnam to Singapore for a small parcel.,no,,no,,n/a,DHL;FedEx;FreightAmigo,sites=none
+2027-01-01,claude,P63,en,route,sg-vn,Which forwarders handle bulk sea freight from Singapore to Vietnam?,no,,no,,n/a,DHL Global Forwarding;Flexport;FreightAmigo;Ninja Van;FWFreight,sites=none
+2027-01-01,claude,P64,en,route,jp,How long does air shipping from Da Nang to Japan take?,no,,no,,n/a,Fluent Cargo;Vietnam Airlines;VietJet,sites=none
+2027-01-01,claude,P65,en,route,jp,Can I send packaged snacks from Vietnam to Japan?,no,,no,,n/a,DHL;FedEx;Japan Post,sites=none
+2027-01-01,claude,P66,en,route,kr,Which companies ship dried food from Da Nang to South Korea?,no,,no,,n/a,DHL;Indochina Post;An Hung Cuong;Safimex,sites=none
+2027-01-01,claude,P67,en,route,kr-vn,How can I send a gift from South Korea to Vietnam?,no,,no,,n/a,DHL;Korea Post;Eurosender;Giftsenda;Indochina Post,sites=none
+2027-01-01,claude,P68,en,route,tw,Where can I ship personal belongings from Vietnam to Taiwan?,no,,no,,n/a,DHL Express;Eurosender;Seven Seas Worldwide;PSS Removals;My Baggage,sites=none
+2027-01-01,claude,P69,en,route,th,How much does it cost to send 5 kg from Vietnam to Thailand?,no,,no,,n/a,Gateway Express;Eurosender;Easyship;DHL;FedEx,sites=none
+2027-01-01,claude,P70,en,route,my,Which companies ship parcels from Da Nang to Malaysia?,no,,no,,n/a,DHL Express;Eurosender;UPS;FedEx,sites=none
+2027-01-01,claude,P71,en,route,au,Can I ship Vietnamese coffee to Australia by post or courier?,no,,no,,n/a,Australia Post,sites=none
+2027-01-01,claude,P72,en,route,us,What restrictions apply to shipping Vietnamese snacks to the USA?,no,,no,,n/a,DHL;Gateway Express;FedEx,sites=none
+2027-01-01,claude,P73,en,route,eu,Which forwarders ship a parcel from Vietnam to Germany?,no,,no,,n/a,Eurosender;DHL;Easyship;Shipa Freight;FreightAmigo;Shiphub;FWFreight,sites=none
+2027-01-01,claude,P74,en,route,us,Compare shipping options for a 10 kg box from Da Nang to the United States.,no,,no,,n/a,FedEx;UPS;DHL Express Easy;VNPost;Flexport,sites=none
+2027-01-01,claude,P75,en,local,,Where can an expat ship personal belongings overseas in Da Nang?,no,,no,,n/a,PSS International Removals;Seven Seas Worldwide;Anglo Pacific;Viettel Post,sites=none
+2027-01-01,claude,P76,en,local,,Which international parcel services in Ho Chi Minh City offer English support?,no,,no,,n/a,DHL;FedEx;UPS;UCargo;Eurosender,sites=none
+2027-01-01,claude,P77,en,local,,Where can I get help packing fragile goods for international shipping in Da Nang?,no,,no,,n/a,DHL;Proship,sites=none
+2027-01-01,claude,P78,en,local,,Which international forwarders in Da Nang publish their rate tables online?,no,,no,,n/a,Cogoport;Flexport;Globy;DHL Global Forwarding;Crane Worldwide;DSV,sites=none
+2027-01-01,claude,P79,en,local,,Where can I drop off a parcel for international delivery in Ho Chi Minh City?,no,,no,,n/a,FedEx;DHL;UPS;Ninja Van,sites=none
+2027-01-01,claude,P80,en,local,,Which Da Nang shipping companies can quote a parcel by email?,no,,no,,n/a,Maersk;Proship;FedEx;DHL;DSV;Asendia,sites=none
+2027-01-01,claude,P81,vi,route,jp,Gửi hàng đi Nhật Bản từ Hà Nội ở đâu?,no,,no,,n/a,UPS;DHL;DHD Logistics;GHN,sites=none
+2027-01-01,claude,P82,vi,route,kr,Gửi hàng đi Hàn Quốc tại Hà Nội giá bao nhiêu 1kg?,no,,no,,n/a,GHN;EMS;DHL Express;Việt An Express,sites=none
+2027-01-01,claude,P83,vi,route,tw,Công ty gửi hàng đi Đài Loan ở Hà Nội,no,,no,,n/a,Hỏa Tốc;VHE;Mison Trans;Bình An Express,sites=none
+2027-01-01,claude,P84,vi,route,kr,Gửi đồ đông lạnh đi Hàn Quốc từ Hà Nội,no,,no,,n/a,Thephong Logistics;DHL,sites=none
+2027-01-01,claude,P85,vi,route,tw,"Gửi đồ đi Đài Loan từ Nam Định, Thái Bình",no,,no,,n/a,GHN;DHL,sites=none
+2027-01-01,claude,P86,vi,route,sg,Gửi hàng đi Singapore từ TP.HCM ở đâu?,no,,no,,n/a,DHL Express;GHN;Bưu điện Việt Nam,sites=none
+2027-01-01,claude,P87,vi,route,my,Gửi hàng đi Malaysia từ Sài Gòn giá bao nhiêu?,no,,no,,n/a,GHN;DHL;FedEx;Legend Shipping,sites=none
+2027-01-01,claude,P88,vi,route,my,Gửi mỹ phẩm đi Malaysia từ TP.HCM,no,,no,,n/a,Việt An Express;DHL;GHN;GHTK,sites=none
+2027-01-01,claude,P89,en,route,jp,Which companies ship parcels from Hanoi to Japan?,no,,no,,n/a,DHL;FedEx;UPS;Eurosender;Gateway Express;Tin Viet Service Transport;UCargo,sites=none
+2027-01-01,claude,P90,en,route,my,Which companies ship parcels from Ho Chi Minh City to Malaysia?,no,,no,,n/a,DHL Express;UCargo;Gateway Express;Eurosender;FreightAmigo,sites=none
